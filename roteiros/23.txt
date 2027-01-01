@@ -1,0 +1,103 @@
+EPISÓDIO 23: Do desejo ao sistema no ar
+Etapa 6: Sistema, empresa e criação
+Duração: 04:45
+
+Intenção, projeto, plano, prova, publicação e volta.
+
+AULAS ORIGINAIS QUE ELE COBRE
+- Curso 14, Fazer sistemas com IA, do começo ao fim: aula 1.1, O que muda e por onde começar
+- Curso 14, Fazer sistemas com IA, do começo ao fim: aula 2.1, A intenção escrita
+- Curso 14, Fazer sistemas com IA, do começo ao fim: aula 3.1, Do desejo ao projeto
+- Curso 14, Fazer sistemas com IA, do começo ao fim: aula 4.1, O plano antes do código
+- Curso 14, Fazer sistemas com IA, do começo ao fim: aula 5.1, Dê um jeito de ele se conferir
+- Curso 14, Fazer sistemas com IA, do começo ao fim: aula 6.3, Publicar com segurança
+- Curso 14, Fazer sistemas com IA, do começo ao fim: aula 7.1, Fechar o ciclo
+- Curso 14, Fazer sistemas com IA, do começo ao fim: aula 8.1, Fechamento
+
+=== O PROBLEMA ===
+
+[00:00]
+Alguém tem uma ideia boa. Conta para um, que conta para outro, que manda construir. Um mês depois o sistema fica pronto. E não é aquilo.
+Antes, construir era caro, então todo mundo pensava bastante. Agora construir é rápido. E dá para fazer a coisa errada em uma tarde.
+
+[00:21]
+Quando o forno assa em metade do tempo, a fila muda de lugar.
+Construir ficou barato. Decidir bem e conferir bem viraram o trabalho. E esse trabalho é seu, mesmo sem programar.
+
+=== A IDEIA ===
+
+[00:33] As três folhas
+O caminho inteiro cabe em três folhas. Cada uma lê a anterior. A primeira é a intenção: o que incomoda, o que se quer, e com que limites.
+A segunda é o projeto: o que o sistema faz, em frases numeradas que dá para conferir.
+A terceira é o plano: o que muda, em que ordem, o que pode quebrar.
+Só depois vem a construção. Mudar uma linha na folha custa um minuto. Mudar o sistema pronto custa dias.
+
+[01:01] A intenção tem cinco partes
+A intenção é a sua folha. Problema, em palavras suas. Não precisa ser bonito.
+Resultado esperado. Quem é afetado. Restrições: o que não pode acontecer.
+E a parte mais valiosa: perguntas em aberto. Escrever o que você não sabe evita que alguém decida calado no seu lugar.
+
+[01:23] O projeto mostra a briga
+No projeto, peça uma coisa que quase ninguém pede: mostre onde duas regras se chocam.
+É o arquiteto que avisa: você quer janela grande e gastar menos com ar. As duas não cabem. Qual vence?
+
+[01:36] O teste do plano
+E como saber se o plano está bom? Tem um teste simples. Se um estranho conseguiria fazer só com aquela folha, está pronto.
+É a receita que a sua irmã faz igual, sem ligar para você.
+
+[01:49] Ir ao ar, e saber voltar
+Construiu? Peça a prova. Se era um defeito, primeiro um teste que falha por causa dele. Depois o conserto. E quem conserta não mexe na prova.
+Para publicar, ambientes separados: um de ensaio, um de verdade, com chaves diferentes.
+E a volta. O bombeiro treina a saída de emergência em dia calmo. Voltar para a versão de ontem tem que ser o caminho mais treinado de todos.
+
+[02:16] Depois de pronto
+Depois que entra no ar, o sistema se vigia. Uma conta simples, sem IA, mede um número e compara com o normal.
+Saiu um pouco, anota. Saiu mais, o Claude investiga, sem mexer em nada.
+Saiu muito, uma pessoa decide.
+E o que se descobriu vira uma nova intenção. O caminho recomeça.
+
+=== NO SEU DIA ===
+
+[02:38] O aviso de garantia
+Um caso. O dono de uma oficina quer que o sistema avise quando a garantia de uma peça estiver para vencer. Simples, e sem encher ninguém de mensagem.
+Parece pronto para construir. Mas quantos dias antes? Por onde? E quem digita a data?
+E a oficina já tem duas regras: avisar com trinta, quinze e cinco dias, e mandar no máximo uma mensagem por mês a cada cliente.
+Percebeu a briga? Quinze e cinco dias caem no mesmo mês. Sem a folha, alguém descobriria isso com o cliente reclamando.
+
+=== NA TELA ===
+
+[03:13] A intenção, escrita pelo Claude
+Pedi ao Claude que escrevesse essa folha de verdade. Cinco linhas.
+Agora repare nesta: no máximo um aviso por peça. O dono não disse isso. O Claude completou sozinho.
+É por isso que você lê a folha. Corrigir aqui é riscar uma linha.
+  | (intent.md)
+  | Problema: Garantias de peças vencem sem que ninguém avise o cliente.
+  | Resultado esperado: Sistema avisa o cliente antes do vencimento, uma vez por peça.
+  | Quem é afetado: Clientes da oficina e equipe de atendimento.
+  | Restrições: No máximo um aviso por peça; mensagem curta e simples.
+  | Perguntas em aberto: Quantos dias antes avisar? Por WhatsApp ou SMS? Quem cadastra a data de garantia?
+
+[03:31] E ele acha a briga?
+Depois, dei a folha e as duas regras da casa, e pedi: aponte o conflito.
+Ele achou o choque entre as regras, e terminou com a pergunta certa: qual aviso manter?
+Mas olhe o final da resposta: limita um por peça. É aquela restrição que ninguém pediu. Ela já entrou na conta. Erro na primeira folha desce para todas as outras.
+  | > Aponte em até 40 palavras o conflito entre as regras da casa e a pergunta que o dono precisa responder antes de alguém construir.
+  | Regra 1 exige avisos 30, 15 e 5 dias antes; regra 2 permite 1 mensagem por cliente por mês. 30 e 15 dias podem cair no mesmo mês, e a restrição limita 1 por peça. Dono: qual aviso manter?
+
+=== 5 USOS ===
+
+[03:54]
+Cinco maneiras de usar. Um: antes do próximo projeto, peça: me entreviste, e escreva a intenção em cinco linhas.
+Dois: leia a folha procurando o que você não disse.
+Três: peça os conflitos: onde as minhas regras brigam?
+Quatro: antes de publicar qualquer coisa, faça a volta uma vez, de propósito.
+E cinco: use as três folhas fora do computador. Obra, viagem, evento: intenção, projeto e plano.
+
+=== PARA LEVAR ===
+
+[04:23] Quatro coisas para guardar
+Para levar. Intenção, projeto e plano, antes de construir.
+Pergunta em aberto escrita vale mais que suposição calada.
+Peça a prova, e ensaie a volta.
+Conta detecta, IA investiga, gente decide.
+No próximo episódio, as cinco decisões de quem põe o Claude dentro de uma empresa.

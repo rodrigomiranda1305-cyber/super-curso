@@ -1,0 +1,110 @@
+EPISÓDIO 26: Criar sem perder a sua cara
+Etapa 6: Sistema, empresa e criação
+Duração: 05:18
+
+Onde a IA entra na criação e a sua política em uma página.
+
+AULAS ORIGINAIS QUE ELE COBRE
+- Curso 12, IA no trabalho criativo: aula 1.1, IA no trabalho criativo: comece do zero
+- Curso 12, IA no trabalho criativo: aula 2.1, Para que serve a sua peça
+- Curso 12, IA no trabalho criativo: aula 2.2, Quanto custa produzir
+- Curso 12, IA no trabalho criativo: aula 3.1, Os 4 Ds em um projeto criativo
+- Curso 12, IA no trabalho criativo: aula 4.1, Dizer o que você faz para poder cobrar
+- Curso 12, IA no trabalho criativo: aula 5.1, A decisão em uma página
+- Curso 12, IA no trabalho criativo: aula 6.1, Os cinco papéis da IA
+- Curso 12, IA no trabalho criativo: aula 6.2, Sua política de uso de IA
+
+=== O PROBLEMA ===
+
+[00:00]
+Você pede um texto ao Claude. Vem bom. Você muda duas palavras e publica. Na semana seguinte, lê o texto de um concorrente, e parece que a mesma pessoa escreveu os dois.
+E, de certo modo, escreveu. Modelo igual, com pedido parecido, dá resultado parecido.
+
+[00:20]
+Neste episódio, o ponto de partida é diferente de todos os outros.
+Comece sem IA. E deixe cada uso merecer entrar. Não usar também é uma boa resposta, desde que seja escolha.
+
+=== A IDEIA ===
+
+[00:33] O que segura a sua peça?
+Primeira pergunta: o que segura essa peça de pé? São três valores. Expressão: o que ela faz sentir.
+Conexão: a relação entre pessoas que ela cria. A mensagem para um amigo no hospital vale por isso. Ela pede você.
+E singularidade: o detalhe que só você escolheria. O aviso de feriado não precisa de nada disso. Só precisa ser claro.
+Ache o valor que sustenta a peça, e proteja a etapa onde ele nasce.
+
+[01:03] O custo muda de lugar
+Segunda pergunta: quanto custa de verdade? A IA não apaga o custo. Ela troca de lugar.
+Tira horas de fazer, e põe horas de escolher e conferir. A máquina de lavar tirou o tanque, e trouxe pilhas maiores para dobrar.
+
+[01:19] Os cinco papéis
+Terceira: que papel ela vai ter? São cinco. Nenhum. Consultora, que dá ideia, e nada dela entra na peça.
+Construtora de ferramenta: ela faz o programa que você usa para criar.
+Coautora: parte do que ela gerou está na peça final. E o quinto, em que a obra é a própria IA conversando com o público.
+A linha que divide é uma só: o que ela fez chega ao público? Se chega, cresce a sua obrigação de avisar, de conferir direitos e de responder.
+
+[01:50]
+E cuidado: o papel muda sem avisar. Uma frase dela que ficou no texto já é coautoria.
+Por isso, a ordem importa. Primeiro a sua ideia. Depois, a dela. Se você pergunta antes de pensar, herda o olhar dela, e nem percebe.
+
+[02:07] Padrão que dá para cobrar
+E o que protege a sua cara é um padrão escrito. "Tem que ficar bom" não julga nada.
+"Eu sei quando vejo", também não. Isso é critério preso na sua cabeça.
+Padrão é frase que outra pessoa consegue usar. O produto aparece nos dois primeiros segundos. Isso julga.
+Sem padrão escrito, o "está bom assim" ganha sempre.
+
+=== NO SEU DIA ===
+
+[02:30] Três trabalhos, três respostas
+Um caso. Uma pessoa faz três tipos de peça, e chega a três respostas diferentes.
+O vídeo de aniversário da mãe: nenhuma IA. O que vale ali é a mão dela, até com os defeitos.
+O anúncio de um produto: a IA dá vinte ideias, ela escolhe uma, reescreve e grava. Consultora.
+O manual de instruções: a IA escreve quase tudo, e ela confere cada passo. Coautora.
+A mesma pessoa, no mesmo dia. Não existe uma posição única. Existe uma decisão para cada tipo de trabalho.
+
+=== NA TELA ===
+
+[03:06] O pedido vago cai no mesmo lugar
+Fiz um teste. Pedi, várias vezes, a primeira frase de um vídeo sobre organizar a rotina. Sem dizer mais nada.
+Veio: você já percebeu que a sua rotina não está sob controle? E depois: a sua rotina não está bagunçada por falta de força de vontade.
+Você já ouviu essas frases mil vezes. Aí acrescentei um padrão: cena concreta, no máximo catorze palavras, cite um objeto, sem pergunta e sem promessa.
+Olhe a diferença. Ontem a caneca de café ficou esquecida na pia pela terceira vez.
+E outra: na segunda, eu procurei a chave do carro por vinte minutos inteiros. O mesmo modelo. O que mudou foi o padrão.
+Só falta uma coisa, que ele não pode dar: a cena precisa ter acontecido com você. Essa caneca, ele inventou.
+  | > Escreva a primeira frase de um vídeo curto sobre organizar a rotina. Só a frase.
+  | Você já percebeu que sua rotina não está sob controle quando o dia termina...
+  | Sua rotina não está bagunçada por falta de força de vontade...
+  | > (...) Meu padrão: começa com uma cena concreta que aconteceu, tem no máximo 14 palavras, cita um objeto (...)
+  | Ontem a caneca de café ficou esquecida na pia pela terceira vez.
+  | Na segunda, eu procurei a chave do carro por vinte minutos inteiros.
+
+[03:57] A sua política, em uma página
+E, para não decidir tudo de novo a cada peça, escreva a sua política. Três perguntas. Onde a IA entra?
+O que eu conto, e para quem?
+E quando eu revejo? Sem isso, ela envelhece calada.
+E teste com um caso ruim: faltam dois dias, e um atalho proibido resolveria. Se a página não responde, ela não está pronta.
+  | (minha-politica.md)
+  | ONDE ENTRA
+  | Ideias e variações: sim. Texto final: só depois do meu rascunho.
+  | Mensagem para pessoa querida: nunca.
+  | O QUE EU CONTO
+  | Se algo gerado chega ao público, eu digo. Se perguntarem, eu respondo.
+  | QUANDO REVEJO
+  | A cada 6 meses, ou quando surgir ferramenta que faça a parte difícil.
+
+=== 5 USOS ===
+
+[04:21]
+Cinco maneiras de usar. Um: antes de abrir o Claude, escreva a sua ideia em três linhas. Só então peça a opinião dele.
+Dois: pegue três peças suas de que você se orgulha, e peça: que padrões aparecem nas três?
+Três: escreva cinco frases proibidas suas, aquelas que todo mundo usa.
+Quatro: use o Claude como leitor chato: onde este texto poderia ser de qualquer pessoa?
+E cinco: uma vez por mês, faça uma peça inteira sem IA. Habilidade parada enferruja.
+
+=== PARA LEVAR ===
+
+[04:52] Quatro coisas para guardar
+Para levar deste episódio, e do curso inteiro. Primeiro a sua ideia, depois a dela.
+Padrão escrito protege a sua cara.
+A IA faz. Quem escolhe, confere e assina é você.
+E o que você não pratica, enferruja.
+Agora é com a mão na massa. Abra o terminal, digite barra professor, e comece por uma tarefa sua, de verdade.

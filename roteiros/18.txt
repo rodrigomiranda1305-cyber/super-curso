@@ -1,0 +1,112 @@
+EPISÓDIO 18: Um agente por dentro
+Etapa 5: Agentes, ferramentas e conexões
+Duração: 05:12
+
+O laço, as ferramentas bem descritas e a chave que é cartão de crédito.
+
+AULAS ORIGINAIS QUE ELE COBRE
+- Curso 16, Plataforma do Claude: aula 1.1, O que é a Claude Platform
+- Curso 16, Plataforma do Claude: aula 1.2, A primeira chamada
+- Curso 16, Plataforma do Claude: aula 2.1, O ciclo do agente por dentro
+- Curso 16, Plataforma do Claude: aula 2.2, Dar mãos ao Claude
+- Curso 16, Plataforma do Claude: aula 2.3, Deixar pensar antes
+- Curso 16, Plataforma do Claude: aula 5.1, O Claude Code escreve a integração
+- Curso 18, Ferramentas pela API: aula 1.1, Ferramentas que o Claude escolhe certo
+- Curso 18, Ferramentas pela API: aula 1.2, Entrada sempre no formato certo
+
+=== O PROBLEMA ===
+
+[00:00]
+Você já usa agentes há um tempo. Mas o que acontece lá dentro, entre o seu pedido e a resposta?
+Você não precisa programar um. Só que, quando um agente trava, gasta demais ou faz bobagem, quem entende o mecanismo sabe onde olhar.
+
+[00:15]
+E o mecanismo é mais simples do que parece. Guarde esta frase.
+O Claude decide. O seu programa faz. O Claude, sozinho, não abre arquivo nem manda e-mail. Ele pede.
+
+=== A IDEIA ===
+
+[00:29] O laço do agente
+Pense num cirurgião. Ele pede: bisturi. A instrumentadora entrega. Ele olha, e pede o próximo.
+Com o agente é igual. O programa manda a tarefa e a lista de ferramentas.
+O Claude responde: quero usar esta aqui, com estes dados.
+O programa executa e devolve o resultado.
+E a roda gira, até ele dizer: terminei.
+
+[00:54] Como ele sabe a hora de parar
+Cada resposta vem com um motivo de parada. É um aviso pequeno. Quero ferramenta: a roda continua.
+Terminei: o programa mostra a resposta. E se parar por outro motivo, como texto longo demais, o programa tem que sair da roda. Senão, fica pagando a mesma conta sem fim.
+
+[01:14] API
+E por onde o programa fala com o Claude? Pela API. É uma porta: um programa manda o pedido, o outro devolve a resposta.
+Usar o aplicativo é ir ao restaurante. Usar a API é levar a cozinha para dentro da sua empresa. Só que ela é cobrada pelo uso, separada da assinatura.
+
+[01:33] A chave é um cartão de crédito
+Para entrar por essa porta, existe uma chave. E chave de API vale como cartão de crédito. Quem tiver, gasta no seu nome.
+Então ela nunca fica na página, que qualquer visitante consegue ler por dentro.
+Fica no servidor, num arquivo separado, fora do histórico do projeto.
+E com um limite de gasto ligado no painel.
+
+[01:55] Ferramenta mal descrita é ferramenta mal usada
+Agora, a parte que mais muda resultado. O Claude nunca vê o seu programa por dentro. Ele só vê o nome e a descrição de cada ferramenta.
+Descrição boa diz o que faz, quando usar, quando não usar e o que ela não devolve. E o erro também ensina: número não encontrado, confira o formato.
+Num exemplo dos cursos, seis ferramentas viraram três, bem descritas. O acerto foi de catorze para vinte e seis, em trinta perguntas. Com o mesmo modelo.
+
+[02:26] Forma certa não é verdade certa
+E dá para obrigar o Claude a preencher os campos no formato exato. Isso se chama modo estrito.
+É como o formulário que só aceita data no campo de data. Acaba com a bagunça. Mas não sabe se a data está certa.
+E deixe sempre a opção de campo vazio. Sem ela, faltou a informação, ele inventa uma.
+
+[02:47]
+Um último botão: quanto ele pensa antes de responder.
+Decisão difícil, mais pensamento. Tarefa simples, menos. Para dizer que horas são, ninguém pede uma semana.
+
+=== NO SEU DIA ===
+
+[02:59] Um agente que responde: tem essa peça?
+Um caso concreto: um agente que responde, tem essa peça?
+Primeira ferramenta: consultar o estoque. Só lê.
+Segunda: reservar por vinte e quatro horas. Essa muda alguma coisa, então tem limite e fica anotada.
+E uma terceira, que quase todo mundo esquece: chamar uma pessoa.
+O que não existe é uma ferramenta de dar desconto. E isso é a segurança mais forte de todas. O que não está na lista, ele não tem como fazer.
+
+=== NA TELA ===
+
+[03:29] Os passos de um agente de verdade
+Gravei os passos de um agente. Pedi: nesta planilha de vendas, qual peça faturou mais?
+Primeiro pedido dele: ache o arquivo. O programa devolveu o nome.
+Segundo: me mostre as primeiras linhas. Ele queria entender as colunas.
+Terceiro: rode este programa, que ele mesmo escreveu. Voltaram os totais.
+E terminou: a válvula. Três pedidos, três devoluções, uma resposta. O laço inteiro está aí.
+  | > Em vendas.csv, qual peça faturou mais (quantidade x preco)? (...)
+  | PEDE     achar arquivo: vendas.csv
+DEVOLVE  vendas.csv
+  | PEDE     ver as 5 primeiras linhas
+DEVOLVE  data,peca,quantidade,preco...
+  | PEDE     rodar um programa Python
+DEVOLVE  válvula: 8320 / correia: 7310 / óleo: 4898 / filtro: 4896
+  | FIM      A válvula faturou mais, com 8.320 no total.
+
+[04:01] Quando travar, olhe aqui
+E agora você sabe onde olhar. Usou a ferramenta errada? É a descrição.
+Mandou o dado errado? É o formato, ou falta um exemplo.
+Não para nunca? É a condição de saída.
+Inventou um campo? Faltou a opção de deixar vazio.
+
+=== 5 USOS ===
+
+[04:20]
+Cinco maneiras de usar. Um: quando um agente errar, peça: mostre que ferramentas você usou, em ordem, e com que dados.
+Dois: antes de encomendar um agente, faça a lista do que ele não vai ter como fazer.
+Três: toda ferramenta que muda alguma coisa ganha limite e registro.
+Quatro: escreva as mensagens de erro como quem ensina um funcionário novo.
+E cinco: não escreva essa ligação na mão. Peça ao Claude Code. Diga o arquivo, o padrão e como deve terminar.
+
+=== PARA LEVAR ===
+
+[04:51] Quatro coisas para guardar
+Para levar. O Claude decide, o programa faz.
+Pedir, executar, devolver, repetir: isso é um agente.
+A descrição da ferramenta decide o acerto.
+E chave de API é cartão de crédito.
+No próximo episódio, a tomada que liga o Claude a tudo o que não é seu.

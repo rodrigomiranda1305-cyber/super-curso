@@ -1,0 +1,104 @@
+EPISÓDIO 9: Qual Claude abrir para cada trabalho
+Etapa 3: Claude todo dia
+Duração: 05:00
+
+Conversa, Cowork, Claude Code, navegador, planilha e celular.
+
+AULAS ORIGINAIS QUE ELE COBRE
+- Curso 6, Claude no dia a dia: aula 1.4, O Claude no computador
+- Curso 6, Claude no dia a dia: aula 2.2, Criar com artefatos
+- Curso 6, Claude no dia a dia: aula 4.1, Casos de uso por área
+- Curso 6, Claude no dia a dia: aula 4.2, Use o Claude onde o trabalho está
+- Curso 6, Claude no dia a dia: aula 5.1, E agora?
+- Curso 4, Claude Cowork: aula 1.1, O que é o Claude Cowork
+- Curso 4, Claude Cowork: aula 1.2, Preparar o Cowork
+- Curso 4, Claude Cowork: aula 1.3, O que o Cowork faz por você
+- Curso 4, Claude Cowork: aula 3.1, Claude no Chrome
+- Curso 4, Claude Cowork: aula 3.2, Claude no Microsoft 365
+- Curso 4, Claude Cowork: aula 4.4, Resumo do Cowork e próximos passos
+- Curso 7, Claude Code do zero: aula 1.1, O que é o Claude Code
+
+=== O PROBLEMA ===
+
+[00:00]
+Conversa no site, aplicativo do computador, Cowork, Claude Code, extensão do navegador, Claude dentro do Excel. É tudo Claude. E dá uma preguiça só de escolher.
+Aí a pessoa usa sempre o mesmo: o chat. E passa a tarde copiando de um lado e colando do outro.
+
+[00:19]
+Se você está copiando e colando sem parar, está no Claude errado.
+A regra é uma só: leve o Claude até o trabalho, e não o trabalho até ele.
+
+=== A IDEIA ===
+
+[00:28] Três jeitos principais
+Comece por três. Eles resolvem quase tudo.
+O chat é para pensar junto. Perguntar, decidir, escrever um texto, entender um assunto. Quem costura os passos é você.
+O Cowork é para receber pronto. Você passa um serviço de vários passos, aponta uma pasta, e ele devolve o documento, a planilha, a apresentação.
+E o Claude Code é para construir e automatizar. Ele lê as pastas, cria programas, roda, confere e conserta.
+
+[00:59] A mesma tarefa, em dois lugares
+Um exemplo que fixa. O que devo colocar numa proposta comercial? Isso é chat.
+Monte a proposta usando estes três arquivos. Isso é Cowork. Percebe? Um conversa sobre o trabalho. O outro faz o trabalho.
+
+[01:17] agente
+O Cowork e o Claude Code têm uma coisa em comum: são agentes. Agente é uma IA que usa ferramentas e trabalha em ciclos, até cumprir um objetivo.
+Pergunte no chat por que o relatório não saiu ontem. Ele supõe. Pergunte ao Claude Code. Ele abre o registro do sistema e mostra a linha do erro.
+
+[01:37] E quando o trabalho mora em outro lugar
+E os outros? Use quando o trabalho mora num lugar específico.
+No navegador, a extensão do Chrome. Serve para aquele portal de fornecedor que não exporta nada. Você entra com o seu login, e ele trabalha na tela aberta.
+Dentro do Excel, do Word ou do PowerPoint, quando o arquivo já está aberto e falta lapidar.
+No celular, para falar uma ideia, fotografar uma etiqueta ou disparar um pedido na rua.
+E mexendo na sua tela, com mouse e teclado. Funciona, mas é o caminho mais lento. Deixe para o sistema antigo que não tem outra porta.
+
+[02:13] A ordem das portas
+Para ligar o Claude a um sistema, siga a ordem das portas. Primeiro, o conector, que é a ligação oficial, como a do Gmail e a do Drive.
+Não tem conector? O navegador.
+Não abre no navegador? Aí sim, a tela.
+
+=== NO SEU DIA ===
+
+[02:30] Um dia inteiro, cada coisa no seu lugar
+Veja um dia de trabalho com cada um no seu lugar. No caminho, você fotografa a etiqueta de um motor e pergunta que peça é aquela. Celular.
+De manhã, precisa decidir se vale a pena vender um tipo novo de máquina. Conversa, para pensar junto. Chat.
+Depois do almoço, juntar cinco cotações numa tabela e escrever o comparativo. Cowork, com uma pasta só para isso.
+No fim da tarde, você quer que isso aconteça sozinho toda segunda. Virou sistema: Claude Code.
+
+=== NA TELA ===
+
+[03:04] A pasta é o tamanho do mundo dele
+Agora na tela. No Cowork, a escolha mais importante é a pasta. A pasta que você aponta é o tamanho do mundo dele.
+Não entregue a pasta Documentos inteira. Crie uma pasta do serviço, com o material de verdade: as cotações, o modelo da empresa, o histórico.
+E deixe o modo padrão, em que ele pergunta antes de enviar ou compartilhar. Apagar de vez, ele pergunta sempre.
+
+[03:30] O pedido, com cara de serviço
+E o pedido tem cara de serviço passado para um colega. O que sai no final, de onde tirar, e o detalhe que só você sabe.
+Ele mostra o plano antes. Você lê e corrige, se precisar. Interromper cedo é barato.
+E o arquivo aparece na pasta, pronto para revisar.
+  | > Compare as 5 cotações desta pasta numa tabela: preço, prazo, garantia e frete.
+  | > Depois escreva meia página dizendo qual você escolheria e por quê.
+  | > Atenção: o fornecedor 3 já atrasou duas vezes. Prazo pesa mais que preço.
+  | Plano: 1) ler os 5 PDFs  2) montar a tabela  3) conferir totais  4) escrever a recomendação
+  | Criado: comparativo-cotacoes.xlsx e recomendacao.docx
+
+[03:48]
+Mais uma coisa para quem agenda tarefa. Se ela usa só serviços da nuvem, costuma rodar com o computador desligado.
+Se usa arquivo do seu computador, ele precisa estar ligado. Computador dormindo é tarefa atrasada.
+
+=== 5 USOS ===
+
+[04:03]
+Cinco maneiras de usar. Um: conte quantas vezes você copia e cola num trabalho. Passou de três? Troque de Claude.
+Dois: crie uma pasta por serviço, com os modelos da empresa dentro, antes de abrir o Cowork.
+Três: use a câmera do celular para etiqueta, nota fiscal, quadro de reunião.
+Quatro: decida no chat, monte no Cowork, automatize no Claude Code. Nessa ordem.
+E cinco: só agende o que já deu certo uma vez, feito na mão e conferido.
+
+=== PARA LEVAR ===
+
+[04:35] Quatro coisas para guardar
+Para levar. Chat para pensar. Cowork para receber pronto. Claude Code para construir.
+Leve o Claude até o trabalho.
+A ordem das portas: conector, navegador e, por último, a tela.
+A pasta que você aponta é o tamanho do mundo dele.
+No próximo episódio: como parar de repetir a mesma explicação toda vez.

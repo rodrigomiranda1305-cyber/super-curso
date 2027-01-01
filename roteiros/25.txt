@@ -1,0 +1,102 @@
+EPISÓDIO 25: Um colega que não é gente
+Etapa 6: Sistema, empresa e criação
+Duração: 04:34
+
+Times com agentes, canal público e responsabilidade que se passa aos poucos.
+
+AULAS ORIGINAIS QUE ELE COBRE
+- Curso 13, Times de gente e agentes: aula 1.1, Da IA de cada um para a IA do time
+- Curso 13, Times de gente e agentes: aula 2.1, O que faz um agente ser do time
+- Curso 13, Times de gente e agentes: aula 2.2, Como é um time forte com agentes
+- Curso 13, Times de gente e agentes: aula 3.1, Seu time está pronto?
+- Curso 13, Times de gente e agentes: aula 3.2, Como começar em duas semanas
+- Curso 15, Claude no Slack: aula 1.1, Conheça o Claude no Slack
+- Curso 15, Claude no Slack: aula 1.2, Na mensagem direta
+- Curso 15, Claude no Slack: aula 1.3, No canal público
+- Curso 15, Claude no Slack: aula 1.4, No canal privado
+- Curso 15, Claude no Slack: aula 1.5, Escolher o lugar do trabalho
+- Curso 15, Claude no Slack: aula 2.1, Memória e instruções do canal
+- Curso 15, Claude no Slack: aula 2.2, Falar sem ser chamado
+- Curso 15, Claude no Slack: aula 2.3, Trabalho com hora marcada
+- Curso 15, Claude no Slack: aula 4.1, Dar uma responsabilidade
+- Curso 15, Claude no Slack: aula 4.2, Hábitos do time
+
+=== O PROBLEMA ===
+
+[00:00]
+Quatro pessoas da mesma empresa pedem ao Claude o resumo da mesma reunião. Saem quatro resumos quase iguais. E cada um age pelo seu.
+É como três pessoas da casa anotando a lista do mercado sem se falar. Volta leite repetido, e falta café.
+
+[00:17]
+Quase igual é pior do que nenhum. Porque todo mundo acha que está certo.
+A saída é simples: pergunte uma vez, onde todos leem.
+
+=== A IDEIA ===
+
+[00:26] O que faz dele um colega
+O que transforma um assistente em colega? Três coisas. Crachá próprio: ele entra com o nome dele e as chaves dele, não com as suas.
+Memória do time: guarda o que cada um ensinou.
+E o mural: ele lê o que a equipe escreve. Decisão falada no corredor, para ele, não existe.
+
+[00:46] Três lugares para pedir
+O Claude já trabalha dentro do Slack, que é um programa de conversa de equipe, por salas. O nome é Claude Tag. Mas a regra vale para qualquer lugar.
+Na mensagem direta, ele age como você. Serve para rascunho, e para o que é só seu.
+Na sala fechada, assunto para poucos: dinheiro, pessoas, jurídico. Quem está na sala tem a chave.
+Na sala aberta, todo o resto. Porque todos corrigem, e a correção de um ajuda todos.
+Na dúvida, a pergunta é: para quem é este trabalho? E, se os dois servem, escolha o aberto.
+
+[01:25] Post-it e placa
+E a correção, como fica? Dita uma vez, vale para aquela conversa. Para durar, há dois lugares.
+Memória é o post-it. Instrução é a placa na parede. Teste no post-it. O que provou valor, vira placa.
+
+[01:41] Rotina boa sabe calar
+E ele pode trabalhar com hora marcada. Uma boa rotina diz cinco coisas: quando, onde olhar, o que conta, o que publicar, e o que fazer num caso estranho.
+E tem uma linha que vale por todas: se nada precisa de atenção, não publique nada. Alarme que toca todo dia vira música de fundo.
+
+[02:00] Confiança se solta aos poucos
+Agora, quanto soltar? Como você faria com um funcionário novo. No primeiro dia, ele atende o telefone. Negociar com fornecedor vem meses depois.
+E confiança é por tipo de tarefa. Ele pode ser ótimo no resumo, e ainda ruim na resposta ao cliente.
+
+=== NO SEU DIA ===
+
+[02:19] A oficina com um agente
+Um caso. Uma oficina põe um agente na sala do time. Começa pequeno: uma sala, quatro pessoas, uma tarefa visível.
+Na primeira semana, alguém revisa todo dia. E responde ali mesmo: faltou o nome da peça.
+Na segunda, o resumo já sai sozinho. A resposta ao cliente, ele só rascunha.
+Um dia alguém deixa ele responder direto. Ele promete um prazo que ninguém deu. Volta para o rascunho, só essa tarefa.
+Isso não é fracasso. É o jeito certo: solta, mede, e recolhe só o que falhou.
+
+=== NA TELA ===
+
+[02:57] A rotina que sabe calar
+Testei essa rotina, com uma fila inventada. A regra: publique só o que precisa de decisão. Se não houver nada, diga: nada a publicar.
+Primeiro dia, tudo no prazo. Ele calou.
+Segundo dia: uma peça atrasada, e um cliente que ligou três vezes. Agora ele falou, e veio com a recomendação pronta.
+É assim que um bom colega fala com você. Problema, e sugestão. A decisão é sua.
+  | > Publique só o que precisa de decisão de uma pessoa, uma linha por item, com a sua recomendação no fim. Se nada precisa de atenção, responda apenas: (nada a publicar).
+  | (nada a publicar)
+  | OS 102: atrasada 2 dias, falta peça, fornecedor sem resposta. Recomendação: cotar a peça com outro fornecedor hoje e avisar o cliente do novo prazo.
+OS 104: cliente ligou 3 vezes pedindo previsão. Recomendação: ligar hoje com uma data estimada...
+
+[03:26] Dar um resultado, não uma ordem
+E o passo seguinte é trocar a ordem pela responsabilidade. Repare nas três partes: a meta, o que é dele, e o que volta para mim.
+Ele confirma, e propõe o ritmo.
+Decisões juntas, duas vezes por semana. Porque agora o recurso mais escasso é a sua atenção.
+
+=== 5 USOS ===
+
+[03:45]
+Cinco maneiras de usar. Um: antes de pedir, pergunte: alguém do time já pediu isso?
+Dois: em toda rotina que você já tem, acrescente: sem novidade, não mande nada.
+Três: explicou a mesma coisa duas vezes? Escreva como instrução.
+Quatro: escreva para cada tarefa quem é o dono: ele, ele com a sua revisão, ou só você.
+E cinco: use as três partes com gente também: a meta, o que é seu, o que volta para mim.
+
+=== PARA LEVAR ===
+
+[04:16] Quatro coisas para guardar
+Para levar. Pergunte onde todos leem.
+O que não está escrito não existe para ele.
+Rotina boa sabe calar.
+E confiança se solta por tarefa, aos poucos.
+No próximo episódio, o último: como criar com IA sem perder a sua cara.

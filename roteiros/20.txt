@@ -1,0 +1,101 @@
+EPISÓDIO 20: Quando a ligação sai do seu computador
+Etapa 5: Agentes, ferramentas e conexões
+Duração: 04:52
+
+Avisos, limites de pasta, servidor na rede e o que já saiu de uso.
+
+AULAS ORIGINAIS QUE ELE COBRE
+- Curso 21, MCP avançado: aula 1.1, O servidor pede ajuda ao Claude do usuário
+- Curso 21, MCP avançado: aula 1.2, Passeio pelo código da amostragem
+- Curso 21, MCP avançado: aula 1.3, Avisar durante o trabalho longo
+- Curso 21, MCP avançado: aula 1.4, Passeio pelo código dos avisos
+- Curso 21, MCP avançado: aula 1.5, Dizer em que pastas ele pode mexer
+- Curso 21, MCP avançado: aula 1.6, Passeio pelo código das raízes
+- Curso 21, MCP avançado: aula 2.1, As mensagens que passam entre os dois
+- Curso 21, MCP avançado: aula 2.2, A ligação na mesma máquina
+- Curso 21, MCP avançado: aula 2.3, A ligação pela rede
+- Curso 21, MCP avançado: aula 2.4, O truque da linha aberta
+- Curso 21, MCP avançado: aula 2.5, Crescer sem perder a conversa
+
+=== O PROBLEMA ===
+
+[00:00]
+No seu computador, a ligação funcionava perfeita. Aí alguém pôs o servidor na internet, para a equipe toda usar. E a barra de progresso sumiu. O aviso não chega. Às vezes dá certo, às vezes não.
+Ninguém mexeu no programa. O que mudou foi o lugar.
+
+[00:19]
+Este é o episódio mais técnico do curso. Você não precisa construir nada disso.
+Precisa saber o que perguntar a quem constrói. São três perguntas, e elas valem dinheiro.
+
+=== A IDEIA ===
+
+[00:31] Na mesma máquina, ou na rede
+Na mesma máquina, o Claude e o servidor são dois colegas na mesma sala. Qualquer um fala quando quiser.
+Na rede, é diferente. É como ligar para uma empresa. Você liga quando quer. Ela só consegue falar com você enquanto a linha está aberta.
+
+[00:48] Quando a equipe cresce
+E quando muita gente usa, um servidor só não dá conta. Entram vários, com um distribuidor na frente. Como uma lotérica com cinco guichês.
+Agora imagine: você contou a sua história no guichê dois, e na volta caiu no quatro. Ele não sabe de nada.
+A saída é levar todos os papéis, toda vez. Cada pedido se explica sozinho. Isso se chama sem estado. E tem um preço: perdem-se os avisos no meio do caminho.
+
+[01:17] As três perguntas
+Então, as perguntas. Primeira: precisa de aviso durante o trabalho, ou só do resultado final?
+Segunda: quem pode usar? Servidor na rede, sem identificação, atende qualquer um que descobrir o endereço.
+Terceira: foi testado com a mesma configuração do uso real? Funcionar na sua mesa não prova que funciona na rede.
+
+[01:40]
+Agora, o assunto que mais engana. Você diz ao servidor em que pastas ele pode mexer.
+Só que dizer o limite não é impor o limite. A placa "só funcionários" não segura ninguém. A porta com chave, sim.
+
+[01:55] O que o servidor também sabe pedir
+O padrão MCP trouxe outros três recursos, e é bom reconhecer os nomes. Avisos de progresso, como o elevador que mostra o andar.
+Pastas liberadas, que eu acabei de contar.
+E amostragem: o servidor pede um texto emprestado ao seu Claude. É o marceneiro usando a energia da sua casa, no serviço da sua casa.
+Só que aqui vem o alerta. Em julho de dois mil e vinte e seis, o padrão foi revisado. Amostragem e pastas liberadas foram marcadas como ultrapassadas. Ainda funcionam, mas não se usa em coisa nova.
+
+=== NO SEU DIA ===
+
+[02:30] O consultor que ofereceu a integração
+Um caso. Alguém oferece à sua empresa um servidor que liga o Claude ao sistema de pedidos. Preço bom, prazo curto.
+Você faz três perguntas. Quem consegue acessar esse endereço? Ele responde: é só não divulgar.
+Que pastas ele alcança, e quem confere? Ele responde: está escrito na configuração.
+E que versão do padrão vocês usam? Silêncio.
+Você não sabe programar, e acabou de evitar um problema grande.
+
+=== NA TELA ===
+
+[03:00] O mesmo limite, com e sem conferência
+Testei o limite de pasta. Um servidor de mentira, com uma pasta liberada, e quatro pedidos.
+Os dois primeiros são normais: um orçamento, e um pedido numa subpasta. Abrem dos dois jeitos.
+O terceiro usa dois pontinhos, que no computador querem dizer: volte uma pasta. Ele tenta sair e pegar a folha de pagamento. Só com o aviso, abriu.
+O quarto disfarça melhor, entra e sai. Só com o aviso, abriu também. Com a conferência, os dois foram recusados.
+  | $ python pastas.py
+  | pedido                       só o aviso   com conferência
+orcamento.txt                abriu        abriu
+2026/pedido.txt              abriu        abriu
+  | ../folha-de-pagamento.txt    abriu        RECUSADO
+  | 2026/../../senhas.txt        abriu        RECUSADO
+
+[03:34] O que pedir a quem constrói
+Então peça assim: uma única função que confere o caminho, e todas as outras passam por ela.
+Prédio com três portarias vigiadas e uma aberta é um prédio aberto.
+Peça também a prova: mostre o pedido que tenta sair, e a recusa.
+E peça a data da documentação que foi seguida. Porque padrão novo muda rápido.
+
+=== 5 USOS ===
+
+[03:55]
+Cinco maneiras de usar. Um: antes de aprovar uma integração, faça as três perguntas: aviso, acesso e teste real.
+Dois: funcionava na mesa e quebrou na rede? Diga isso ao Claude Code, com essas palavras. Já corta metade da busca.
+Três: peça que ele tente furar o próprio limite, numa pasta de teste.
+Quatro: em qualquer tarefa demorada, peça um aviso a cada fase. Trabalho calado parece quebrado.
+E cinco: pergunte sempre: isso que você me ensinou ainda vale na versão atual? Confira na documentação oficial.
+
+=== PARA LEVAR ===
+
+[04:32] Quatro coisas para guardar
+Para levar. Na rede, o servidor só fala com a linha aberta.
+Para crescer, cada pedido precisa se explicar sozinho.
+Limite sem conferência é só uma placa.
+E padrão novo muda: pergunte a versão.
+No próximo episódio, por que a mesma resposta pode custar um centavo ou treze.

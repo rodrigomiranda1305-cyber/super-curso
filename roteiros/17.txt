@@ -1,0 +1,106 @@
+EPISÓDIO 17: Trabalha enquanto você dorme
+Etapa 4: Claude Code
+Duração: 04:59
+
+Hora marcada, modo sem tela e a conferência do que rodou sozinho.
+
+AULAS ORIGINAIS QUE ELE COBRE
+- Curso 1, Claude Code em ação: aula 3.1, Tarefas agendadas e modo headless
+- Curso 1, Claude Code em ação: aula 3.2, GitHub Actions e revisão de código
+- Curso 1, Claude Code em ação: aula 4.1, Conferir o que rodou sozinho
+- Curso 14, Fazer sistemas com IA, do começo ao fim: aula 5.1, Dê um jeito de ele se conferir
+- Curso 14, Fazer sistemas com IA, do começo ao fim: aula 6.1, IA na revisão
+
+=== O PROBLEMA ===
+
+[00:00]
+Sete da manhã. O relatório de ontem já está na sua mesa, com os atrasos no topo. Ninguém pediu. Ninguém apertou nada.
+Esse é o sonho. O pesadelo é parecido: sete da manhã, e um robô trabalhou a noite inteira errado, sem ninguém olhando.
+
+[00:18]
+A diferença entre os dois não é o robô. É a ordem das coisas.
+Primeiro dá certo na mão. Depois ganha hora marcada. Nunca o contrário.
+
+=== A IDEIA ===
+
+[00:28] Três lugares para uma tarefa rodar sozinha
+Uma tarefa pode rodar sozinha em três lugares. Na nuvem: roda com o seu computador desligado, mas não enxerga os arquivos dele.
+No seu computador: enxerga tudo, mas a máquina precisa estar ligada.
+E dentro de um programa seu, com um kit para programadores. Esse é para quem vai construir um produto.
+A pergunta que decide é: onde moram os arquivos dessa tarefa?
+
+[00:53] modo sem tela
+No seu computador, o segredo é o modo sem tela. Em inglês, headless. Em vez de abrir a conversa, você manda um comando com o pedido, e ele devolve a resposta.
+Parece pouco. Mas um comando pode ser chamado por outro programa, por um relógio, por um botão. É a peça que faltava.
+
+[01:13] Resposta para gente e resposta para programa
+E tem um detalhe que muda tudo: o formato. Para uma pessoa, um texto serve.
+Para um programa, você quer campos fixos: tipo, urgência, resumo. Aí a resposta entra direto numa planilha, sem ninguém copiar.
+
+[01:29] Rodar sem ninguém pede quatro cercas
+Sem ninguém olhando, coloque quatro cercas. Lista do que pode usar. O resto é negado, sem perguntar.
+Limite de passos, para não rodar para sempre.
+Rascunho antes de envio. No começo, ele escreve e não manda.
+E um diário, com hora e resultado.
+
+[01:48] Conferir na medida
+E a conferência. Quanto menos você olhou, mais você confere. Comece pelo que mudou.
+Depois, a prova. O teste passou? A soma bateu?
+E uma segunda opinião fria, de quem não viu o trabalho nascer.
+A cada semana certa, você olha um pouco menos. A cada erro, volta a olhar tudo.
+
+[02:11]
+E uma dica de médico: para provar um conserto, meça antes e depois.
+Primeiro, um teste que falha por causa do defeito. Só então conserte. Se ele passar, você tem a prova.
+E a frase que não pode faltar: conserte o trabalho, e não o teste.
+
+=== NO SEU DIA ===
+
+[02:29] A triagem que roda de hora em hora
+Um caso: a loja recebe mensagens o dia inteiro. Alguém precisa ler tudo e achar o que é urgente.
+Semana um, na mão. Você cola dez mensagens e ajusta o pedido, até ele acertar as dez.
+Semana dois, sem tela, em rascunho. O programa roda de hora em hora e só escreve numa planilha. Ninguém recebe nada.
+Semana três, com um aviso. O que for urgência cinco manda um alerta para uma pessoa. Quem responde ainda é gente.
+E toda sexta, uma conferência de cinco minutos: abra dez linhas, ao acaso, e veja se você concordaria.
+
+=== NA TELA ===
+
+[03:07] Duas mensagens, sem abrir conversa
+Rodei exatamente isso, com duas mensagens de treino. A primeira: bom dia, minha máquina parou, e tenho entrega amanhã cedo.
+Voltaram três campos. Conserto. Urgência cinco. E o resumo.
+A segunda: queria saber o preço da correia, sem pressa.
+Orçamento. Urgência um.
+Uns sete segundos cada. Nenhuma tela aberta, nada copiado. Um programa simples lê esses campos e decide quem avisar.
+  | $ claude -p "Classifique a mensagem do cliente..." --output-format json --json-schema (tipo, urgencia, resumo)
+  | tipo: conserto     urgencia: 5
+resumo: Máquina parou; entrega amanhã cedo; ajuda urgente
+  | $ (a mesma linha, com a segunda mensagem)
+  | tipo: orcamento    urgencia: 1
+resumo: Cliente pede preço de correia, modelo 10 pés
+
+[03:38] O relógio e o pedido
+Para dar hora marcada, você não precisa aprender comando nenhum. Diga em português.
+E peça as cercas na mesma frase.
+E peça para ser avisado quando falhar. Robô que falha calado é o pior de todos.
+
+[03:53]
+E um aviso para quem trabalha com programa em equipe: esse mesmo Claude pode revisar cada mudança antes de ela entrar, no GitHub, que é onde as equipes guardam o código.
+A IA aponta o defeito. A pessoa decide se aquilo entra. Aprovação de robô não conta como aprovação de gente.
+
+=== 5 USOS ===
+
+[04:11]
+Cinco maneiras de usar. Um: escolha uma tarefa que você já faz com o Claude toda semana, e que deu certo três vezes. Essa é a primeira a ganhar horário.
+Dois: nas duas primeiras semanas, só rascunho.
+Três: peça resposta em campos fixos quando o destino for uma planilha.
+Quatro: exija o aviso de falha, com o motivo.
+E cinco: marque cinco minutos por semana para conferir dez casos ao acaso.
+
+=== PARA LEVAR ===
+
+[04:38] Quatro coisas para guardar
+Para levar. Primeiro dá certo na mão, depois ganha horário.
+Quem roda sozinho precisa de cerca.
+Quanto menos você olhou, mais você confere.
+E robô que falha calado é o pior de todos.
+Fim da etapa do Claude Code. Na próxima, a gente abre um agente por dentro.

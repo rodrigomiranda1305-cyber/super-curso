@@ -1,0 +1,112 @@
+EPISÓDIO 24: Pôr o Claude numa empresa
+Etapa 6: Sistema, empresa e criação
+Duração: 05:07
+
+As cinco decisões e a ordem delas.
+
+AULAS ORIGINAIS QUE ELE COBRE
+- Curso 11, Implantar numa empresa: aula 1.1, Cinco decisões e o molde
+- Curso 11, Implantar numa empresa: aula 1.2, Quem é dono de cada decisão
+- Curso 11, Implantar numa empresa: aula 1.3, O que precisa estar pronto antes
+- Curso 11, Implantar numa empresa: aula 2.1, Uma organização ou várias
+- Curso 11, Implantar numa empresa: aula 2.2, Seus grupos
+- Curso 11, Implantar numa empresa: aula 3.1, Que ferramenta cada grupo recebe
+- Curso 11, Implantar numa empresa: aula 3.2, Conectores
+- Curso 11, Implantar numa empresa: aula 4.1, Quem cria e quem espalha
+- Curso 11, Implantar numa empresa: aula 5.1, Limites de gasto
+- Curso 11, Implantar numa empresa: aula 5.2, Gastar melhor sem mexer no limite
+- Curso 11, Implantar numa empresa: aula 6.1, O que dá para provar depois
+- Curso 11, Implantar numa empresa: aula 6.2, Sinais de que pegou
+- Curso 11, Implantar numa empresa: aula 7.1, Como as decisões se puxam
+- Curso 11, Implantar numa empresa: aula 7.2, Quando chega novidade
+
+=== O PROBLEMA ===
+
+[00:00]
+Uma empresa compra o Claude para todo mundo numa segunda-feira. Na sexta, tem gente que não usou, tem gente que ligou no sistema de vendas sem avisar, e um grupo que já gastou o mês inteiro.
+Ninguém errou de propósito. É que comprar é fácil. Decidir quem pode o quê, ninguém decidiu.
+
+[00:19]
+Antes das cinco decisões, vem uma folha com duas metades.
+O que é dar certo? E o que não pode acontecer no caminho? Se faltar a segunda, a pressa decide por você.
+
+=== A IDEIA ===
+
+[00:31] As cinco decisões, em ordem
+As cinco, na ordem, porque cada uma limita a seguinte. Primeira, estrutura: quem fica dentro da mesma cerca.
+Segunda, acesso: que ferramenta cada grupo recebe, e o que ela alcança.
+Terceira, criação: quem cria, e quem espalha para os outros.
+Quarta, gasto. Quinta, registro: o que dá para provar depois.
+E cada decisão precisa de um dono: alguém que possa se comprometer, não alguém com o cargo parecido.
+
+[01:00] Permissão se soma
+Uma armadilha na estrutura. As permissões vão em grupos. E quem está em dois grupos soma os dois.
+Pôr alguém no grupo fechado não tira nada do que o grupo aberto deu. É a chave mestra no bolso. Para restringir, tire do grupo aberto.
+
+[01:17] Os três portões do conector
+No acesso, entre uma pessoa e um sistema ligado existem três portões. O da empresa, o do grupo e o da própria pessoa.
+E o Claude só enxerga o que aquela pessoa já podia ver. Comece com todo mundo só lendo. Escrever se conquista, com uma tarefa que prove a necessidade.
+
+[01:35] Criar livre, espalhar com revisão
+Na criação, o caminho do meio funciona bem. Deixe criar à vontade, e revise na hora de espalhar.
+É o mecânico que inventa um gabarito ótimo. Usa hoje. Mas, antes de virar padrão da oficina, outra pessoa confere a medida.
+Ninguém aprova a própria criação.
+
+[01:54] O dinheiro, sem susto
+No gasto, antes de aumentar limite, olhe o modelo padrão. Quase ninguém muda o que já vem escolhido, então o padrão define a conta.
+Desligue tarefa agendada que ninguém lê. É o ar ligado na sala vazia.
+E o limite do grupo se ajusta pelo uso típico. Quem precisa de mais, num mês de pico, vira exceção com nome e prazo.
+
+[02:16] Quatro que não têm volta fácil
+Agora, as quatro que são caras de desfazer. Decida devagar.
+Tomar posse do domínio, que junta as contas pessoais feitas com o e-mail da empresa. Avise as pessoas antes.
+Quantas organizações abrir. Quase sempre, uma só.
+A ligação dos grupos com o cadastro da empresa.
+E o prazo de guarda das conversas. Mudar o prazo dá. Recuperar o que ele apagou, não.
+
+=== NO SEU DIA ===
+
+[02:44] Uma empresa de doze pessoas
+Isso serve para empresa pequena? Serve, e cabe numa folha. Imagine doze pessoas: dois no financeiro, três no atendimento, cinco na oficina e dois donos.
+A cerca é uma só. Dentro dela, três grupos.
+O atendimento lê o estoque e os pedidos. Ninguém escreve no sistema no primeiro mês.
+E dois donos com acesso de emergência, não um só. Porque um dia um deles perde o celular.
+
+=== NA TELA ===
+
+[03:12] O plano em cinco linhas
+Dei essa empresa inventada ao Claude, e pedi as cinco decisões, uma linha cada.
+Estrutura por área. Cada um vê só o seu.
+Olhe a terceira linha: só os donos criam, a equipe apenas usa. Eu discordo. É assim que a boa ideia do balcão morre calada.
+O resto está bom: teto por área, com alerta, e revisão todo mês.
+O rascunho saiu em segundos. A decisão continua sendo sua.
+  | > Empresa inventada: 12 pessoas (...) exatamente 5 linhas, uma por decisão (...)
+  | Estrutura: um projeto por área (...), com os donos como administradores.
+Acesso: cada área vê só o seu (...)
+  | Quem cria e espalha: só os donos criam e convidam; equipe apenas usa.
+  | Gasto: teto mensal por área (...), com alerta em 80%.
+Registro: histórico de uso por pessoa e área (...)
+
+[03:40] Como saber se pegou
+E, depois de dois meses, como saber se funcionou? Olhe dois números. Alcance: quantos voltam toda semana.
+Profundidade: quanto cada um depende de verdade.
+Número baixo é uma pergunta, não uma sentença. Pouca gente? Falta acesso ou treino. Uso raso? A ferramenta não encaixou.
+E não vire cota. Se virar, as pessoas passam a trabalhar para o número.
+
+=== 5 USOS ===
+
+[04:09]
+Cinco maneiras de usar. Um: escreva as duas metades, o que é dar certo e o que não pode acontecer, para qualquer ferramenta nova.
+Dois: faça uma tabela com quem pode ler e quem pode escrever em cada sistema. Vai ter surpresa.
+Três: confira se existem dois donos em tudo que é essencial: domínio, e-mail, banco e site.
+Quatro: uma vez por mês, desligue uma assinatura ou tarefa que ninguém lê.
+E cinco: chegou novidade? Três perguntas: quem recebe, o que ela alcança, e se muda o risco.
+
+=== PARA LEVAR ===
+
+[04:44] Quatro coisas para guardar
+Para levar. Estrutura, acesso, criação, gasto e registro. Nessa ordem.
+Permissão se soma: para restringir, tire.
+Comece lendo, e escreva quando provar que precisa.
+E ligue o registro antes do primeiro uso.
+No próximo episódio, o que muda quando o Claude deixa de ser seu e passa a ser do time.

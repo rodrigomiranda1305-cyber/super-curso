@@ -1,0 +1,117 @@
+EPISÓDIO 15: Skill boa se testa, se conserta e se divide
+Etapa 4: Claude Code
+Duração: 05:17
+
+Comparar com e sem, achar o defeito, empacotar em plugin.
+
+AULAS ORIGINAIS QUE ELE COBRE
+- Curso 2, Skills: aula 1.5, Compartilhar skills
+- Curso 2, Skills: aula 1.6, Consertar skills que não funcionam
+- Curso 1, Claude Code em ação: aula 2.2, Skills que conferem o trabalho
+- Curso 1, Claude Code em ação: aula 4.2, Plugins
+- Curso 4, Claude Cowork: aula 2.4, Plugins no Cowork
+- Curso 4, Claude Cowork: aula 4.2, Testar skills antes de confiar
+- Curso 4, Claude Cowork: aula 4.3, Compartilhar com a equipe
+- Curso 14, Fazer sistemas com IA, do começo ao fim: aula 4.3, Skills como memória da empresa
+
+=== O PROBLEMA ===
+
+[00:00]
+Você criou uma skill, ficou orgulhoso, e mandou para a equipe. Uma semana depois, ninguém usa. Um diz que não funciona, outro nem sabia que existia.
+Quem cria a skill sabe desviar dos defeitos dela. Os outros, não.
+
+[00:16]
+Então, antes de confiar, faça a pergunta certa. Não é só, ficou bom?
+É: ficou melhor do que sem ela?
+Se empata, a skill só ocupa espaço.
+
+=== A IDEIA ===
+
+[00:28] O teste de uma skill
+O teste é simples. Você pega pedidos reais, do jeito que outra pessoa escreveria.
+Roda cada um duas vezes: com a skill e sem a skill.
+Compara lado a lado, e escreve o que faltou. Faltou o prazo ajuda. Não gostei, não ajuda.
+Ajusta uma coisa por vez e roda de novo. Uma ou duas rodadas costumam bastar.
+Inclua sempre um caso esquisito, no limite. É nele que ela tropeça.
+
+[00:57] Quando ela não funciona, é um destes quatro
+E quando ela não funciona? Quase sempre é um de quatro casos. Descubra qual, e o conserto vem quase pronto.
+Ela não entra. O problema é a descrição. Junte as frases que as pessoas falam de verdade.
+Ela nem aparece na lista. É o lugar ou o nome: a pasta tem o nome da skill, e o arquivo se chama SKILL.md, com o começo em maiúsculas.
+Entra a errada. As descrições estão parecidas demais. Deixe cada uma bem específica.
+E quebra no meio. Falta um programa instalado, falta uma permissão, ou o caminho do arquivo está errado.
+
+[01:37] Conselho e trava, de novo
+Mais um ponto, que já apareceu antes. Skill é conselho. Ela deixa o erro raro.
+Se o erro não pode acontecer, coloque uma trava atrás. A skill ensina, o hook garante.
+
+[01:50] A primeira skill que vale a pena
+E se você for criar uma só, os cursos sugerem esta: a skill que confere o trabalho do próprio Claude.
+Quando ele termina, ela entra. Roda os testes.
+Lê o que mudou, e não o resumo.
+Vê se alguém afrouxou um teste para ele passar. Acontece.
+E só então diz passou ou falhou, com a prova na tela.
+Pronto deixa de ser parece certo. Vira conferência feita, com o resultado à vista.
+
+[02:18] plugin
+E quando a coisa cresce? Quando você tem três ou quatro skills do mesmo trabalho, junta tudo num plugin. É um pacote: instala de uma vez, com versão.
+Pacote bom nasce de um trabalho, e não de um tema. Fechamento do mês é um pacote. Finanças é grande demais.
+
+[02:38] Instalar o pacote dos outros
+E o contrário: instalar o pacote que outra pessoa fez. Aqui, muita atenção. O plugin roda programas no seu computador, com a sua permissão.
+Estar na loja não quer dizer que é seguro. Antes de instalar, peça ao Claude: leia este pacote e me diga que programas ele roda, e quando.
+E prefira autor conhecido.
+
+=== NO SEU DIA ===
+
+[02:59] A tabela de preço que tinha três versões
+Um caso que toda empresa já viveu. A tabela de preços circula no grupo. Existem três versões, e nenhuma tem dono.
+Com skill compartilhada acontece igual. Por isso, quatro hábitos. O primeiro: toda skill tem dono, com nome.
+Segundo: mudou, testou. Só depois publica.
+Terceiro: nome específico. Preparo reunião confunde. Vendas renovação de cliente, não.
+Quarto: a cada três meses, uma limpeza. O que se usa, o que venceu, o que sai.
+
+=== NA TELA ===
+
+[03:36] Uma skill com defeito, de propósito
+Vamos quebrar uma de propósito. Esta skill tem um erro escondido. A palavra certa seria description. Está escrito descricao.
+Para uma pessoa, dá na mesma. Para o programa, essa skill não tem descrição. Ou seja, ela nunca vai entrar na hora certa.
+  | (.claude/skills/Aviso/SKILL.md)
+  | ---
+  | name: Aviso de Peca
+  | descricao: ajuda com avisos
+  | ---
+  | Escreva um aviso.
+
+[03:55] O validador acha para você
+Existe um comando que confere isso: claude plugin validate, e a pasta das skills.
+Ele achou. Falta a descrição, e é ela que ajuda o Claude a entender quando usar.
+Rodei também na skill boa, do episódio passado. Passou limpa.
+E de novo: você não precisa decorar. Diga: valide as minhas skills e conserte o que estiver errado.
+  | $ claude plugin validate .claude/skills
+  | ⚠ Found 1 warning:
+  | ❯ description: No description in frontmatter. A description helps users and Claude understand when to use this skill.
+  | $ claude plugin validate .claude/skills     (na pasta 14)
+  | ✔ Validation passed
+
+[04:18] O teste, em uma frase
+E para o teste com e sem, o pedido é este.
+Olha o valor disso. O caso esquisito achou um defeito que ia parar no cliente.
+
+=== 5 USOS ===
+
+[04:27]
+Cinco maneiras de usar. Um: antes de dividir uma skill, peça para alguém usar sem você explicar nada.
+Dois: para cada skill, guarde três pedidos de teste. Mudou a skill, rode os três.
+Três: crie a skill de conferência antes de qualquer outra.
+Quatro: a skill empatou com o Claude puro? Aposente.
+E cinco: antes de instalar pacote de fora, peça o raio X: que programas ele roda, e quando.
+
+=== PARA LEVAR ===
+
+[04:56] Quatro coisas para guardar
+Para levar. Skill boa ganha da resposta sem skill.
+Não entrou, é a descrição.
+Compartilhada sem dono, envelhece em silêncio.
+E pacote de fora se lê antes de instalar.
+No próximo episódio, os ajudantes: outros Claudes, com a cabeça limpa, trabalhando para o seu.

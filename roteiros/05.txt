@@ -1,0 +1,102 @@
+EPISÓDIO 5: O que passar para ela e o que fica com você
+Etapa 2: Trabalhar bem com ela
+Duração: 05:05
+
+Delegar é dividir o trabalho por critério, e não por preguiça.
+
+AULAS ORIGINAIS QUE ELE COBRE
+- Curso 8, Fluência em IA: a base: aula 4.1, Delegar a fundo
+- Curso 8, Fluência em IA: a base: aula 4.2, Planejar um projeto com delegação
+- Curso 5, Fluência para quem constrói: aula 3.1, Delegar: a caixa de ferramentas de quem constrói
+- Curso 10, IA na empresa pequena: aula 5.1, Juntando tudo num fluxo real
+- Curso 10, IA na empresa pequena: aula 6.1, O próximo passo
+
+=== O PROBLEMA ===
+
+[00:00]
+Dá para errar com a IA de dois jeitos. O primeiro é não passar nada e continuar fazendo tudo na mão.
+O segundo é passar tudo, inclusive aquilo que só você poderia decidir.
+
+[00:11] Funcionou, e ninguém queria
+Veja um exemplo do segundo erro. Alguém pede um robô de avisos para a equipe.
+O robô fica perfeito. Sem falha nenhuma. Em um dia, manda oitenta mensagens.
+No segundo dia, a equipe silenciou o grupo. A execução estava certa. O que faltou foi alguém perguntar: isso ajuda quem?
+
+=== A IDEIA ===
+
+[00:33]
+A pergunta errada é: uso IA nisso ou não?
+A pergunta certa é outra: em que partes isso se divide, e quem faz cada uma?
+
+[00:42] Quatro tipos de trabalho
+Quebre qualquer tarefa em pedaços, e quase todo pedaço cai em um de quatro tipos.
+Simples e demorado. Juntar notas, passar a limpo, organizar uma lista. Esse você passa adiante, sem dó.
+Incerto. Você não sabe bem o que quer. Aí não é ordem, é conversa.
+Desconhecido. Falta informação. Peça para pesquisar, com fonte.
+E crítico. Preço final, demissão, promessa a cliente, pagamento. Esse fica com você, mesmo que ela consiga fazer.
+
+[01:18] Onde a IA é mais forte num projeto
+Num projeto inteiro, a força da IA não é igual do começo ao fim. Nas pontas estão as pessoas: entender a dor de alguém, no início, e entregar, no final.
+No meio está a execução: montar, escrever, calcular, repetir. É ali que ela brilha.
+E julgar se ficou bom volta para você.
+Por isso, quanto mais rápida fica a execução, mais vale quem sabe escolher o problema certo.
+
+[01:43] teste de aceite
+Antes de delegar, defina o que é pronto. O nome disso é teste de aceite. É uma frase que qualquer pessoa de fora consegue marcar: passou ou não passou.
+O sistema é fácil de usar. Isso não é teste, é desejo. O cliente descobre o prazo em trinta segundos, sem criar conta. Agora sim.
+
+[02:05] Três perguntas antes de passar
+E antes de passar qualquer coisa, três perguntas rápidas.
+Eu entendo o problema? Quem não entende do assunto não consegue julgar o que voltou.
+Esta é a ferramenta certa? Às vezes a resposta é uma planilha, um programa simples ou um telefonema. Conta exata, por exemplo, é serviço de programa.
+E posso mostrar esses dados? Informação sigilosa de cliente muda a escolha, ou some do pedido.
+
+=== NO SEU DIA ===
+
+[02:32] O açougue e as contas da segunda-feira
+Um dos cursos traz um caso ótimo. O dono de duas lojas de açougue perdia horas por semana decidindo quais contas pagar primeiro.
+Ele dividiu o trabalho. A IA junta as notas, as cobranças do e-mail, as vendas e o saldo. Isso é simples e demorado.
+Toda segunda, ela entrega uma recomendação de quem pagar, com o motivo.
+Quem decide e quem paga é ele. Sempre.
+E o melhor vem agora. Antes de confiar, ele rodou o sistema em meses antigos e comparou com o que tinha acontecido. Apareceram dois erros feios.
+Notas já pagas entravam de novo na conta, dezoito mil dólares a mais. E o sistema queria pagar primeiro os valores grandes, quando quem mais cobrava era um fornecedor pequeno.
+Depois de ajustar, horas espalhadas viraram quarenta e cinco minutos por semana.
+
+=== NA TELA ===
+
+[03:23] O pedido, já dividido
+Como isso fica escrito? Eu montei um exemplo para uma loja qualquer. Primeiro, o que é um bom final.
+Depois, o que a IA faz.
+O que ela não faz, escrito com todas as letras.
+E o que ela precisa saber, porque não tem como adivinhar.
+Por último, como a gente vai testar antes de confiar.
+  | (contas-da-semana.md)
+  | Pronto quando: toda segunda, às 8h, eu tenho uma
+  | lista de contas em ordem, com o motivo de cada uma.
+  | A IA faz: juntar notas e boletos, somar, ordenar.
+  | A IA não faz: pagar, prometer data, falar com fornecedor.
+  | Precisa saber: aluguel dia 5, cartão dia 12,
+  | e o fornecedor da correia não espera.
+  | Teste: rodar com outubro e novembro, e comparar.
+
+[03:45] Deixe que ela pergunte primeiro
+E se você ainda não sabe dividir? Peça para ela perguntar antes de fazer.
+Ela pergunta quem decide, qual conta não pode atrasar, onde estão os boletos. Respondendo, a sua própria visão fica clara.
+
+=== 5 USOS ===
+
+[03:58]
+Cinco maneiras de usar. Um: pegue a tarefa que está parada na sua mesa há mais tempo e quebre em cinco pedaços. Marque quem faz cada um.
+Dois: escreva a frase do pronto antes do pedido. Se uma pessoa de fora não consegue marcar passou ou não passou, reescreva.
+Três: teste com o passado. Rode o sistema novo no mês que já fechou, e compare com o que aconteceu.
+Quatro: em todo robô, escreva a linha do que ele não faz. Não paga, não promete, não apaga.
+E cinco: dê destino à hora que sobrou. Se a IA cuidasse disso, eu usaria o tempo para quê? Sem resposta, o tempo some.
+
+=== PARA LEVAR ===
+
+[04:41] Quatro coisas para guardar
+Para levar. Divida antes de decidir: quem faz cada pedaço?
+Execução pode ir. Pessoas, julgamento e entrega ficam com você.
+Defina o pronto com uma frase que dê para testar.
+E não pergunte só se ela consegue. Pergunte se ela deveria.
+No próximo episódio, a segunda pergunta: como sair da reclamação e chegar num pedido que dá certo.

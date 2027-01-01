@@ -1,0 +1,95 @@
+EPISÓDIO 22: Meça, não ache
+Etapa 5: Agentes, ferramentas e conexões
+Duração: 04:47
+
+Uma prova pequena escolhe o modelo e protege o que já funciona.
+
+AULAS ORIGINAIS QUE ELE COBRE
+- Curso 19, Avaliações: aula 1.1, Medir para escolher o modelo
+- Curso 19, Avaliações: aula 1.2, Montar uma avaliação pequena
+- Curso 19, Avaliações: aula 1.3, Conserte o pedido antes de pagar mais
+- Curso 19, Avaliações: aula 2.1, Continuar medindo depois de pronto
+- Curso 16, Plataforma do Claude: aula 1.3, Que modelo usar em cada tarefa
+- Curso 14, Fazer sistemas com IA, do começo ao fim: aula 5.2, Provas que rodam sempre
+
+=== O PROBLEMA ===
+
+[00:00]
+Você melhora um pedido. Testa com um exemplo, fica ótimo. Põe para rodar. Três dias depois, descobre que ele passou a errar um caso que antes acertava.
+Você não mediu. Você achou. E com IA, achar engana, porque a resposta errada vem tão bem escrita quanto a certa.
+
+[00:20]
+A solução é uma coisa que você conhece desde a escola.
+Uma prova. Perguntas, gabarito e correção. O nome técnico é avaliação, ou eval, em inglês.
+
+=== A IDEIA ===
+
+[00:32] Como se monta a prova
+Funciona assim. Junte de vinte a cinquenta casos reais. Inclua os estranhos, porque eles existem.
+Escreva o gabarito antes de ver qualquer resposta. Senão, você se convence de que a resposta dele estava boa.
+Rode todos, e corrija. O que tem resposta exata, um programa corrige.
+O que é texto livre, outro Claude corrige, com regras escritas e com direito de dizer: não sei.
+
+[00:59] O piso vem antes do preço
+E para que serve a nota? Primeiro, para escolher o modelo. A regra é: o piso vem antes do preço.
+Se o erro é barato de consertar, noventa por cento pode servir. Se ele chega ao cliente, ou mexe com dinheiro, o piso sobe.
+É uma escada para um muro de três metros. A de dois não serve, nem pela metade do preço. Só entre as que alcançam é que você compara.
+
+[01:26] Que modelo usar
+Na prática, o Claude vem em tamanhos. O Haiku é rápido e barato, para o simples e repetido.
+O Sonnet, para a tarefa bem definida. O Opus, para o trabalho difícil.
+E o Fable, para o que é muito longo e muito pesado. Nomes mudam, a ideia fica: comece pelo forte, e baixe medindo.
+
+[01:46]
+Mas a descoberta mais útil é outra. Nota baixa quase nunca é culpa do modelo.
+Conserte o pedido antes de pagar mais. No exemplo do curso, duas frases levaram o modelo barato de oitenta e quatro para cem por cento.
+
+[02:01] Leia os erros em cacho
+Como achar a frase que falta? Leia os erros e agrupe. Se cinco clientes erram a mesma rua, o problema é a placa.
+Falta uma regra? Escreva. Ele inventa quando não tem a informação? Permita dizer: não encontrei.
+E peça a citação antes da resposta: primeiro o trecho, depois a conclusão.
+
+=== NO SEU DIA ===
+
+[02:23] Separar as mensagens do WhatsApp
+Um caso. Uma empresa quer que o Claude ponha uma etiqueta em cada mensagem: orçamento, garantia, cobrança, máquina parada, ou outro.
+Ela pega doze mensagens, e o dono escreve o gabarito. E descobre uma coisa sobre a própria empresa: máquina parada ganha de tudo, mesmo que a pessoa pergunte o preço.
+Essa regra ninguém nunca tinha escrito. Estava só na cabeça dele.
+É o melhor presente da prova. Ela obriga você a dizer o que é certo.
+
+=== NA TELA ===
+
+[02:53] A prova, com dois pedidos
+Rodei essa prova, com mensagens inventadas e o modelo mais barato. Primeiro, o pedido simples: escolha uma etiqueta.
+Dez de doze. E olhe os dois erros. A máquina não liga, quanto custa a visita? Ele disse orçamento. Ainda está na garantia, porque a fábrica está parada? Ele disse garantia.
+É um cacho. Os dois são máquina parada com outro assunto junto. Então pus uma frase no pedido: se parou, a etiqueta é sempre parada.
+Doze de doze. O mesmo modelo, o mesmo preço, uma frase a mais.
+  | $ python prova.py A
+  | Pedido A: 10 de 12 certos
+  errou: "A máquina não liga. Quanto custa a visita?"  respondeu orcamento, o certo era parada
+  errou: "Ainda está na garantia? Porque a fábrica está parada aqui."  respondeu garantia, o certo era parada
+  | $ python prova.py B
+  | Pedido B: 12 de 12 certos
+
+[03:31] Depois de pronto, continue medindo
+E depois que entra no ar? Guarde a prova. Mudou o pedido, a skill ou o modelo? Rode de novo antes de confiar.
+E o mundo muda também. Os clientes começam a pedir coisas novas, e a nota cai devagar. Então confira uma amostra de casos novos de vez em quando.
+Todo erro que aparecer vira uma pergunta nova da prova. Assim, ele nunca volta calado.
+
+=== 5 USOS ===
+
+[03:57]
+Cinco maneiras de usar. Um: escolha uma tarefa que o Claude faz toda semana, e junte vinte casos com a resposta certa.
+Dois: antes de pagar um modelo mais caro, rode a prova no barato.
+Três: mostre os erros ao Claude e pergunte: o que eles têm em comum? Que regra faltou?
+Quatro: ao mudar o seu CLAUDE.md, teste os pedidos antigos antes de confiar.
+E cinco: use a mesma ideia com gente. Um gabarito ensina um funcionário novo melhor que uma conversa.
+
+=== PARA LEVAR ===
+
+[04:29] Quatro coisas para guardar
+Para levar. Gabarito primeiro, resposta depois.
+O piso de acerto vem antes do preço.
+Conserte o pedido antes de trocar o modelo.
+E todo erro vira pergunta da prova.
+No próximo episódio começa a última parte: do desejo ao sistema no ar.

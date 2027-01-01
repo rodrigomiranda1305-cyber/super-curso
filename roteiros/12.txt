@@ -1,0 +1,107 @@
+EPISÓDIO 12: Explorar, planejar, fazer e guardar
+Etapa 4: Claude Code
+Duração: 04:57
+
+O fluxo do Claude Code, do primeiro pedido ao trabalho salvo.
+
+AULAS ORIGINAIS QUE ELE COBRE
+- Curso 7, Claude Code do zero: aula 1.2, Como o Claude Code funciona
+- Curso 7, Claude Code do zero: aula 2.1, Instalar o Claude Code
+- Curso 7, Claude Code do zero: aula 2.2, O primeiro pedido
+- Curso 7, Claude Code do zero: aula 3.1, Explorar, planejar, fazer e guardar
+- Curso 1, Claude Code em ação: aula 1.1, Conduzir sessões longas
+- Curso 14, Fazer sistemas com IA, do começo ao fim: aula 4.1, O plano antes do código
+
+=== O PROBLEMA ===
+
+[00:00]
+Você abre o Claude Code e escreve: arrume o meu site. Quarenta minutos depois, ele mexeu em quinze arquivos. E o que você queria era só o telefone.
+Desfazer isso custa uma tarde. Combinar antes custaria uma frase.
+
+[00:16]
+Existe uma hora barata e uma hora cara de corrigir um trabalho.
+Corrigir no plano custa uma frase. Corrigir depois de pronto custa uma tarde.
+Este episódio é sobre trabalhar na hora barata.
+
+=== A IDEIA ===
+
+[00:28] O que ele faz por dentro
+Primeiro, entenda o que ele faz por dentro. É um ciclo de três passos. Ele junta contexto: lê os arquivos, procura, entende.
+Ele age: escreve, muda, roda um comando.
+E verifica: olha o resultado. Se não chegou, volta para o começo.
+É como arrumar uma torneira: olhar, trocar a borracha, e abrir a água. Quem não abre a água não sabe se arrumou.
+
+[00:55] O fluxo de quem conduz
+E o seu trabalho, por cima desse ciclo, tem quatro momentos. Explorar: ele lê e explica como está, sem mexer em nada.
+Planejar: ele diz o que pretende mudar, e você aprova.
+Fazer.
+E guardar: tirar uma foto do projeto, com uma frase dizendo o que mudou. Essa foto se chama commit.
+
+[01:16] modo plano
+O segundo momento tem um botão. Chama modo plano. No terminal, você aperta shift e tab até aparecer.
+Nesse modo, ele estuda e propõe, mas não edita os seus arquivos. Uma ressalva: ele ainda pode rodar comandos para investigar. Em pasta delicada, use o modo manual.
+
+[01:35] Como ler um plano sem saber programar
+E como avaliar um plano sem saber programar? Quatro perguntas de dono.
+Os arquivos citados são os que eu esperava?
+Qual é o passo mais arriscado?
+Que caminho você descartou, e por quê?
+E como vamos saber que deu certo?
+O teste final é simples: se um estranho conseguiria fazer só com esse plano, o plano está pronto.
+
+[01:58] Trabalho longo tem três botões
+Para trabalho longo, mais três botões que valem ouro. Escape duas vezes: volta no tempo. Volta a conversa, os arquivos ou os dois.
+Barra goal: você escreve o que é pronto, e ele não para antes. Tem que ser algo que apareça na tela, como o resultado de um teste.
+E uma cópia separada da pasta, que se chama worktree. Serve para dois Claudes trabalharem ao mesmo tempo sem pisar um no outro.
+
+=== NO SEU DIA ===
+
+[02:25] Trocar o painel sem parar a loja
+Um caso: a loja usa um painel de vendas todo dia, e você quer acrescentar uma aba de garantia. Se quebrar, ninguém vende.
+Explorar: leia o painel e me diga, em linguagem simples, de onde vêm os dados.
+Planejar. Ele propõe mexer em quatro arquivos. Um deles é o do login. Você pergunta por quê. Ele responde que não precisava. Agora são três.
+Fazer, com critério. Só pare quando a aba abrir com os dados de ontem e a soma bater com o relatório.
+E guardar, antes de pedir qualquer outra coisa. Assim, se a próxima ideia der errado, você volta para hoje.
+
+=== NA TELA ===
+
+[03:06] Pedido, plano e resposta
+Agora de verdade. Uma página de treino, de uma oficina inventada. Pedi em modo plano: deixe o telefone clicável no celular, e não mude mais nada.
+Ele devolveu três itens. O arquivo e a linha exata.
+A mudança, e a promessa de que nada mais muda.
+E como conferir: abra no celular e toque no número.
+Isso é um bom plano. Curto, com nome, lugar e prova. Aprovei.
+  | > No topo da página index.html, deixe o telefone clicável no celular. Não mude mais nada. Mostre só o plano, em até 4 linhas: arquivo, mudança e como conferir.
+  | 1. Arquivo: index.html, linha 7.
+  | 2. Mudança: trocar <p>Telefone: (62) 0000-0000</p> por <p>Telefone: <a href="tel:+556200000000">... Nada mais muda.
+  | 3. Como conferir: abra no celular (...) e toque no número. Ele deve abrir o discador.
+
+[03:34] Fazer, conferir e guardar
+Depois que ele fez, conferi pela mudança, e não pelo resumo. Um arquivo, uma linha trocada. Exatamente o combinado.
+E guardei a versão, com uma frase que eu vou entender daqui a seis meses.
+Agora a pasta tem história. A página inicial, e a página com o telefone. Dá para voltar para qualquer uma.
+E você não precisa decorar esses comandos. Diga: guarde esta versão com uma mensagem clara. Ele faz.
+  | $ git diff --stat
+  | index.html | 2 +-
+  | $ git commit -m "telefone clicavel no celular"
+  | $ git log --oneline
+  | fdb540a telefone clicavel no celular
+  | b5e9f67 pagina inicial
+
+=== 5 USOS ===
+
+[04:04]
+Cinco maneiras de usar. Um: comece todo projeto que você não conhece com, leia e me explique em linguagem simples, sem mudar nada.
+Dois: escreva o pedido com três partes. O que, onde, e como saber que ficou certo.
+Três: diante de um plano, pergunte sempre pelo passo mais arriscado.
+Quatro: guarde uma versão antes de cada ideia nova.
+E cinco: abra o Claude Code na pasta do projeto, nunca na pasta Documentos. Onde você abre é o que ele alcança.
+
+=== PARA LEVAR ===
+
+[04:36] Quatro coisas para guardar
+Para levar. Explorar, planejar, fazer e guardar.
+A hora mais barata de corrigir é antes de fazer.
+Todo plano precisa dizer como vamos saber que deu certo.
+E guarde a versão antes da próxima ideia.
+No próximo episódio: até onde ele vai sozinho, e como construir uma trava que ninguém pula.

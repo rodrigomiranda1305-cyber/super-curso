@@ -1,0 +1,107 @@
+EPISÓDIO 6: Da queixa ao pedido que dá certo
+Etapa 2: Trabalhar bem com ela
+Duração: 05:15
+
+Objetivo, contexto, formato, exemplo e como conferir.
+
+AULAS ORIGINAIS QUE ELE COBRE
+- Curso 8, Fluência em IA: a base: aula 5.1, Descrever a fundo: produto, processo e postura
+- Curso 8, Fluência em IA: a base: aula 6.1, Técnicas para pedir melhor
+- Curso 8, Fluência em IA: a base: aula 8.1, O vaivém entre pedir e avaliar
+- Curso 8, Fluência em IA: a base: aula 10.3, Atividades extras: plano e biblioteca de pedidos
+- Curso 5, Fluência para quem constrói: aula 3.2, Descrever bem: da queixa ao pedido
+- Curso 6, Claude no dia a dia: aula 1.2, Sua primeira conversa
+- Curso 6, Claude no dia a dia: aula 1.3, Resultados melhores: corrigir o rumo
+- Curso 9, O que a IA pode e onde erra: aula 5.1, Obediência: quanto você controla
+- Curso 9, O que a IA pode e onde erra: aula 5.2, Prática: a letra e o espírito
+- Curso 10, IA na empresa pequena: aula 3.1, Refinar com a IA
+- Curso 4, Claude Cowork: aula 1.4, Passar a primeira tarefa
+- Curso 15, Claude no Slack: aula 3.1, O pedido que dá certo
+
+=== O PROBLEMA ===
+
+[00:00]
+Você pede uma coisa para a IA, vem um texto morno, e você pensa: ela não é tão boa assim.
+Quase sempre, a resposta genérica é uma decisão sua que ficou para ela tomar. E ela tomou a mais comum.
+
+[00:13] Três pedidos que todo mundo faz
+Veja três pedidos campeões. Deixe mais curto. Deixe mais profissional. Coloque mais detalhe.
+Nos três, ela obedece. E nos três você continua insatisfeito. Porque você pediu quantidade, e precisava de direção.
+Hoje você vai sair da queixa e chegar num pedido que dá certo.
+
+=== A IDEIA ===
+
+[00:34] Pedido completo tem cinco peças
+A palavra em inglês para pedido é prompt. Um bom prompt tem cinco peças. Não é fórmula mágica, é o que você diria a um colega novo e muito literal.
+Objetivo: o que precisa acontecer no fim, e por quê.
+Contexto: o que só você sabe. Quem vai ler, qual é a situação, o que já foi tentado.
+Formato: tamanho, ordem, tabela ou texto.
+Exemplo: um resultado parecido com o que você quer. Um exemplo bom vale por dez adjetivos.
+E conferência: como você, ou ela, vai saber que está certo.
+
+[01:10]
+Adjetivo é armadilha. Rápido, bonito, criativo, profissional: cada pessoa entende uma coisa.
+Escreveu rápido? Diga em quantos minutos. Escreveu curto? Diga quantas linhas. Escreveu bonito? Mostre um que você acha bonito.
+
+[01:29] Letra e espírito
+Existe uma diferença entre a letra e o espírito do pedido. A letra são as palavras. O espírito é a intenção.
+Peça um resumo em cem palavras, e ela pode cortar justamente a ressalva que importava. A letra foi cumprida. O espírito, não.
+Agora diga para que serve: quero decidir se assino, então não corte nenhum risco. Ela sabe o que proteger.
+
+[01:54] Da fala do cliente até o pedido
+E quando o pedido vem de outra pessoa, tem uma corrente no meio. O cliente fala: quero saber se já ficou pronto.
+Isso vira uma necessidade que dá para medir: ver a situação do conserto, atualizada a cada hora.
+Aí entram os casos raros. E se não tiver previsão? E se a peça não chegou?
+Só então vira instrução para a IA. Se o resultado funciona e ninguém gosta, volte por essa corrente e ache o elo que quebrou.
+
+[02:23] A primeira resposta é rascunho
+Mesmo com pedido bom, a primeira resposta é rascunho. O segredo está na volta. Diga o que manter.
+Diga o que mudar, e por quê.
+E ponha alguma coisa sua: um caso, um número, uma opinião.
+Passou de quatro voltas sem melhorar? O problema não é a frase. É o plano, ou falta alguma informação.
+
+=== NO SEU DIA ===
+
+[02:45] A reunião com o fornecedor
+Uma situação de empresa. Amanhã tem reunião com o fornecedor que atrasou três entregas. Perguntar como negociar com fornecedor traz conselho de internet.
+Agora, entregue material. Aqui estão os pedidos do ano e as datas combinadas. Quero sair da reunião com o prazo de cinco dias por escrito.
+Peça que ela pergunte o que falta, antes de fazer. É a hora de completar o que só você sabe.
+Ela monta uma página: os três atrasos, o custo de cada um e três perguntas para a reunião.
+E você confere na planilha o número que vai dizer em voz alta. Não todos: aquele.
+
+=== NA TELA ===
+
+[03:24] Pedido vago, pedido completo
+Vamos ver na tela. Fiz dois pedidos de verdade sobre o mesmo assunto. O primeiro, vago: fale de manutenção de compressor.
+Voltaram trezentas e cinquenta e oito palavras, com lista diária, semanal, tudo. Correto e inútil para o que eu queria.
+O segundo diz para que serve, quem lê, quantas linhas e qual é o limite.
+E veio pronto para imprimir.
+  | > Fale de manutenção de compressor.
+  | Compressor de ar (pneumático, de parafuso ou de pistão) é o caso mais comum, então foco nele... [358 palavras]
+  | > Quero um aviso para colar na parede de uma oficina. Quem lê: o dono, que não é técnico. Três cuidados com o compressor no verão, uma linha cada, no máximo 12 palavras por linha. Só o texto do aviso.
+  | Deixe o compressor em local arejado, longe do sol.
+Drene a água do reservatório ao fim de cada dia.
+Limpe filtros e grades: a sujeira faz o motor esquentar.
+
+[03:48] O mesmo e-mail, com e sem objetivo
+Agora o teste da letra e do espírito. O mesmo e-mail de orçamento, com até quarenta e cinco palavras. Pedi só para encurtar.
+Depois pedi de novo, dizendo que o objetivo era o cliente aprovar até quarta. Olhe a primeira linha: preciso da sua aprovação até quarta.
+O tamanho é quase igual. O resultado, no mundo real, é outro.
+
+=== 5 USOS ===
+
+[04:11]
+Cinco maneiras de usar. Um: complete a frase para que, em todo pedido. Faça isso, para que aquilo aconteça.
+Dois: troque o adjetivo por um número ou por um exemplo colado.
+Três: não sabe como pedir? Peça ajuda para pedir. Escreva: melhore este pedido e me diga o que está faltando.
+Quatro: sem referência na cabeça, peça três versões bem diferentes e comente as três. O seu gosto aparece na comparação.
+E cinco: guarde os pedidos que deram certo, com espaço para trocar o nome, a peça e a data. De cinco a dez modelos cobrem a rotina.
+
+=== PARA LEVAR ===
+
+[04:50] Quatro coisas para guardar
+Para levar. Texto genérico é decisão sua que ficou para ela.
+Cinco peças: objetivo, contexto, formato, exemplo e conferência.
+Quando ela obedecer e errar, repita o objetivo, não a ordem.
+E a primeira resposta é rascunho. Diga o que manter e o que mudar.
+No próximo episódio, o D que quase ninguém treina: conferir.

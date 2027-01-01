@@ -1,0 +1,105 @@
+EPISÓDIO 7: Ficou bom? Prove
+Etapa 2: Trabalhar bem com ela
+Duração: 05:03
+
+Olhar o resultado, o raciocínio e a experiência de quem usa.
+
+AULAS ORIGINAIS QUE ELE COBRE
+- Curso 8, Fluência em IA: a base: aula 7.1, Avaliar a fundo: resultado, raciocínio e postura
+- Curso 5, Fluência para quem constrói: aula 4.1, Avaliar o que foi feito: as cinco lentes
+- Curso 5, Fluência para quem constrói: aula 4.2, Avaliar a experiência de uso
+- Curso 7, Claude Code do zero: aula 3.3, Revisar antes de aceitar
+- Curso 1, Claude Code em ação: aula 4.1, Conferir o que rodou sozinho
+
+=== O PROBLEMA ===
+
+[00:00]
+Ela terminou. A última mensagem diz: tudo pronto, testado e funcionando. E você acredita, porque está cansado e quer que seja verdade.
+Só que essa frase também foi escrita por ela. É a opinião de quem fez o trabalho sobre o próprio trabalho.
+
+[00:17]
+Guarde isto para sempre.
+Acredite na mudança, não no resumo da mudança. Hoje você aprende a conferir rápido e no lugar certo.
+
+=== A IDEIA ===
+
+[00:26] Três lugares para olhar
+Conferir não é reler tudo. É olhar em três lugares.
+O resultado. Está certo? Responde o que eu pedi? Falta alguma coisa?
+O raciocínio. Como ela chegou nisso? Pulou etapa? Que outras saídas ela descartou?
+E o comportamento. Ela está concordando com tudo? Voltou com uma ideia que você já tinha recusado? Isso também é sinal.
+
+[00:54] Cinco lentes para o que ela construiu
+Quando o que ela fez é uma página, uma planilha ou um sistema, use cinco lentes. A maioria para na segunda.
+Lente um: está certo? As contas batem, os casos raros funcionam.
+Lente dois: aguenta o uso real? E se cinquenta pessoas abrirem juntas? E se a internet cair?
+Lente três: resolve o problema de verdade, ou só o que foi pedido?
+Lente quatro: é bom de usar? Quem abre pela primeira vez se acha?
+Lente cinco: prejudica alguém? Expõe um dado, engana, deixa gente de fora?
+Os piores problemas costumam morar nas três últimas, porque ali nenhum teste apita.
+
+[01:36] Crítica que ajuda
+E quando você achar o problema, cuidado com o jeito de dizer. Ficou poluído é uma opinião. A IA não sabe o que fazer com ela.
+Tire os três botões de baixo e dobre o tamanho do preço: isso é uma instrução. Diga o que muda, onde, e por quê.
+
+[01:53] segunda opinião fria
+E tem uma arma forte: a segunda opinião fria. Quem fez o trabalho já está convencido. Então abra outra conversa, sem contar a história, e peça para procurar erros.
+Sem o histórico, ela não sabe os motivos e não se deixa levar por eles. É o olhar de quem chegou agora.
+
+=== NO SEU DIA ===
+
+[02:12] O cálculo de frete que passou no teste
+Um caso comum. Você pede uma calculadora de frete para a equipe usar no balcão. Ela entrega, e as contas batem com as da transportadora.
+Aí você testa como quem usa de verdade. Desliga a internet. A tela fica branca, e o atendente não sabe se errou.
+Pergunta a quem atende. O cliente não quer saber só o valor. Ele quer saber quando chega.
+O botão principal está no fim da tela, no celular ninguém acha.
+Repare. Tecnicamente, estava pronto. Na vida, faltava metade. Dez minutos de lente evitaram uma semana de reclamação.
+
+=== NA TELA ===
+
+[02:52] O que a IA disse que fez
+Vamos ver na prática. Eu preparei um caso na pasta de treino. O pedido era: baixe o preço do compressor para oito mil e quinhentos. E o resumo diz isto.
+Parece ótimo. Mas a gente combinou: acredite na mudança. Existe uma ferramenta chamada git, que guarda o antes e o depois dos arquivos. É o histórico da pasta.
+  | (resumo.txt)
+  | Pronto! Atualizei o preço para R$ 8.500 na oferta.
+  | Tudo certo.
+
+[03:15] O que mudou de verdade
+O comando git diff mostra o que mudou. Primeiro, só a lista de arquivos.
+Dois arquivos. Já é uma pergunta: por que mexeu no arquivo de regras, se eu só pedi o preço?
+Agora, linha por linha. O menos é como era. O mais é como ficou.
+O preço mudou, certo. Mas a garantia pulou de doze para vinte e quatro meses. E o desconto máximo foi de cinco para quinze.
+O resumo não mentiu sobre o preço. Ele só não contou o resto. E você não precisa ler código para pegar isso. Basta ler os nomes e desconfiar do que você não pediu.
+  | $ git diff --stat
+  | oferta.txt | 4 ++--
+  | regras.txt | 2 +-
+  | $ git diff
+  | -Preço: R$ 8.900
++Preço: R$ 8.500
+  | -Garantia: 12 meses
++Garantia: 24 meses
+  | -desconto_maximo = 5
++desconto_maximo = 15
+
+[03:54] O que procurar na lista
+Procure sempre três coisas. O que você não pediu.
+Uma conferência afrouxada, tipo um teste que deixou de existir.
+E senha ou valor fixo escrito no meio do trabalho.
+
+=== 5 USOS ===
+
+[04:06]
+Cinco maneiras de usar. Um: em vez de perguntar se ficou bom, pergunte: que suposições você fez que podem estar erradas?
+Dois: nos números que valem dinheiro, peça a conta aberta, com a origem de cada valor.
+Três: teste com quem nunca viu. Entregue a tela, fique calado e olhe onde a pessoa para.
+Quatro: antes de mandar algo importante, abra uma conversa nova e peça só os defeitos.
+E cinco: quanto menos você olhou enquanto ela trabalhava, mais você confere no final.
+
+=== PARA LEVAR ===
+
+[04:38] Quatro coisas para guardar
+Para levar. Acredite na mudança, não no resumo.
+Olhe o resultado, o raciocínio e o comportamento.
+Funcionar é o mínimo. Resolver e ser bom de usar é o que conta.
+E crítica boa é instrução: o que muda, onde e por quê.
+No próximo episódio, fechamos os quatro Ds com o zelo: privacidade, transparência e o seu nome embaixo.

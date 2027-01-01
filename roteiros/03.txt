@@ -1,0 +1,107 @@
+EPISÓDIO 3: A mesa de trabalho dela enche
+Etapa 1: Entender a máquina
+Duração: 05:43
+
+Conversa comprida piora a resposta. Aprenda a escolher o que entra e a recomeçar.
+
+AULAS ORIGINAIS QUE ELE COBRE
+- Curso 9, O que a IA pode e onde erra: aula 4.1, Memória de trabalho
+- Curso 9, O que a IA pode e onde erra: aula 4.2, Prática: mais contexto pode piorar
+- Curso 1, Claude Code em ação: aula 1.1, Conduzir sessões longas
+- Curso 7, Claude Code do zero: aula 3.2, Cuidar do contexto
+- Curso 16, Plataforma do Claude: aula 3.4, Cuidar do contexto num sistema
+
+=== O PROBLEMA ===
+
+[00:00]
+Você começa uma conversa com o Claude e ele está afiado. Uma hora depois, no mesmo papo, ele esquece uma regra que você deu no começo.
+Você corrige. Ele pede desculpa. E dez mensagens depois, erra de novo. Dá vontade de brigar.
+
+[00:17] A regra que sumiu
+No começo, você pediu: valores sempre com o frete separado.
+Quarenta mensagens depois, chega um orçamento com o frete somado no total.
+Não é teimosia, e não é preguiça. É falta de espaço. E quando você entende isso, para de brigar e começa a arrumar a mesa.
+
+=== A IDEIA ===
+
+[00:36] janela de contexto
+O nome técnico é janela de contexto. Mas pense numa mesa de trabalho. Tudo o que a IA usa para responder precisa estar em cima dessa mesa.
+O que está fora da mesa, para ela não existe. E quando a mesa enche, alguma coisa cai no chão, muitas vezes sem aviso.
+
+[00:53] O que ocupa a mesa
+Olhe a mesa enchendo. Antes de você dizer bom dia, já tem coisa em cima: as instruções do próprio programa e as ferramentas dele.
+Aí entram as suas regras fixas.
+Você manda ler três arquivos grandes. Eles ficam na mesa inteira, mesmo que só uma linha interessasse.
+E a conversa cresce. Cada pergunta, cada resposta, cada tentativa que deu errado.
+Pronto. Quase cheia. A partir daqui, a qualidade cai, e o programa vai ter que resumir ou cortar.
+
+[01:26] O miolo pesa menos
+Tem um segundo efeito, menos conhecido. Mesmo quando cabe tudo, a atenção não é igual. O começo e o fim da conversa pesam mais. O miolo pesa menos.
+É igual a um discurso: você lembra da abertura e do final. Um estudo de dois mil e vinte e três mediu isso e viu o acerto cair mais de trinta por cento quando a informação estava no meio.
+Então, a regra é simples. O que importa vai no começo, e se repete perto do fim.
+
+[01:55]
+E uma verdade que incomoda: quando você corrige a IA, ela não aprende.
+Você só muda o que está na mesa dela, agora. Abriu outra conversa, a correção sumiu. O que precisa durar tem que virar arquivo.
+
+[02:09] Quatro jeitos de cuidar da mesa
+Existem quatro jeitos de cuidar da mesa. O primeiro é buscar só na hora. Em vez de colar o livro inteiro, deixe a IA procurar a página.
+O segundo é resumir a conversa velha e continuar do resumo.
+O terceiro é anotar fora: decisões, regras e o próximo passo, num arquivo.
+E o quarto é o mais subestimado: recomeçar. Conversa nova, mesa limpa, com um bom resumo de entrada.
+
+=== NO SEU DIA ===
+
+[02:35] Uma tarefa que dura três dias
+Um exemplo real: montar o painel de uma empresa, com vendas, estoque e cobrança. É trabalho de dias, não de uma conversa.
+Dia um. Você combina o plano e manda salvar num arquivo: o que decidimos e qual é o próximo passo.
+Dia dois. Conversa nova. A primeira frase é: leia o arquivo do plano e continue do próximo passo. A mesa está limpa, e nada se perdeu.
+No meio do dia, a cobrança ficou pronta e você vai para o estoque. Assunto novo, mesa limpa de novo.
+Ele tentou uma coisa e foi para o lado errado? Não discuta por dez mensagens. Volte até antes do erro e peça de outro jeito. A discussão também ocupa a mesa.
+
+=== NA TELA ===
+
+[03:21] Quanto da mesa já está ocupado
+No Claude Code, o Claude que trabalha dentro das pastas do computador, existe um comando que mostra a mesa: barra context.
+Rodei numa conversa novinha, sem nenhuma pergunta feita. Olhe o que já estava ocupado: quarenta e cinco mil tokens. Token é aquele pedaço de palavra do primeiro episódio.
+Instruções do programa, ferramentas, e as ligações com outros programas, como e-mail e agenda.
+E noventa e dois por cento livre. Aqui a mesa é enorme, de um milhão. Em outros modelos, ela é bem menor, e enche numa tarde.
+  | $ /context
+  | Tokens: 45.4k / 1m (5%)
+  | System prompt     3.8k   0.4%
+  | System tools     28.5k   2.9%
+  | Skills            7.9k   0.8%
+  | Messages          3.1k   0.3%
+  | Free space      921.6k  92.2%
+
+[03:55] Os três comandos da mesa
+Com a mesa enchendo, você tem dois caminhos. Mesmo assunto: barra compact, e você diz o que não pode se perder.
+Ele troca a conversa inteira por um resumo com esse foco. Sem o foco, pode jogar fora justamente o que importava.
+Assunto novo: barra clear. Mesa limpa, sem nada do anterior.
+E para voltar atrás, aperte a tecla escape duas vezes, com a caixa de texto vazia. Aparece uma lista de pontos, e você volta para antes do erro.
+  | $ /compact guarde só as decisões sobre o frete e a lista do que falta
+  | Conversa resumida. Continuamos daqui.
+  | $ /clear
+  | Esc Esc: escolha para qual mensagem voltar
+
+[04:26]
+A regra de bolso cabe numa linha.
+Mesmo assunto, compacte. Assunto novo, limpe.
+
+=== 5 USOS ===
+
+[04:33]
+Cinco maneiras de usar. Um: a regra mais importante vai na primeira linha do pedido, e você repete na última.
+Dois: no fim de um trabalho longo, peça: escreva num arquivo o que decidimos, o que falta e o próximo passo.
+Três: antes de colar um documento, corte o que não muda a resposta. Menos papel, mais atenção.
+Quatro: uma conversa para cada assunto. Orçamento numa, imposto em outra. Um contamina o outro.
+E cinco: repetiu a mesma explicação três vezes na semana? Isso já é arquivo de regra. Nos próximos episódios você vai ver onde ele mora.
+
+=== PARA LEVAR ===
+
+[05:13] Quatro coisas para guardar
+Para levar. Um: o que não está na mesa não existe para ela.
+Dois: o objetivo não é caber tudo. É caber o certo.
+Três: começo e fim pesam mais que o meio.
+Quatro: caiu a qualidade, não brigue. Resuma, anote e recomece.
+Com isso, você já entende a máquina. Na próxima etapa, a outra metade: você. Os quatro Ds, o jeito de trabalhar bem com ela.

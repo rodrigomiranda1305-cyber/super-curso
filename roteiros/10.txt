@@ -1,0 +1,110 @@
+EPISÓDIO 10: Instruções que ficam
+Etapa 3: Claude todo dia
+Duração: 05:13
+
+Projeto, memória e CLAUDE.md: diga uma vez, valha sempre.
+
+AULAS ORIGINAIS QUE ELE COBRE
+- Curso 6, Claude no dia a dia: aula 2.1, Projetos
+- Curso 4, Claude Cowork: aula 2.1, Resultados melhores, mais rápido
+- Curso 4, Claude Cowork: aula 2.2, Contexto que fica: instruções e projetos
+- Curso 1, Claude Code em ação: aula 2.1, Um CLAUDE.md que o Claude segue
+- Curso 7, Claude Code do zero: aula 4.1, O arquivo CLAUDE.md
+- Curso 14, Fazer sistemas com IA, do começo ao fim: aula 4.2, O manual do projeto, na equipe
+- Curso 15, Claude no Slack: aula 2.1, Memória e instruções do canal
+
+=== O PROBLEMA ===
+
+[00:00]
+OS quer dizer ordem de serviço. Coloque o frete separado. Não prometa prazo. Quantas vezes você já explicou isso para a IA?
+Cada conversa nova começa quase do zero. Se a regra mora só na sua cabeça, você vai repetir para sempre.
+
+[00:17] Explicar todo dia ou guardar uma vez
+Quem explica todo dia gasta cinco minutos por conversa e, no dia de pressa, esquece justamente a regra que importava.
+Quem guarda explica uma vez. Hoje você vai ver onde cada tipo de regra mora.
+
+=== A IDEIA ===
+
+[00:30] Quatro andares de instrução
+Pense num prédio de quatro andares. No primeiro, as instruções globais. Falam de você e valem em tudo: quem é, as siglas que usa, como gosta de receber.
+No segundo, o projeto. Fala de um trabalho só, que dura semanas: objetivo, arquivos, decisões.
+No terceiro, a skill. É um passo a passo ensinado, que entra em cena quando o assunto aparece. Dela a gente fala daqui a quatro episódios.
+E no quarto, a memória: notas que ele mesmo vai guardando, quando você diz, lembre disso.
+O erro comum é montar tudo no primeiro dia. Comece pelo que você repete.
+
+[01:11] CLAUDE.md
+No Claude Code, a regra do projeto mora num arquivo de texto chamado CLAUDE.md. É o bilhete que ele lê antes de começar, sempre.
+Pense na folha colada na parede da cozinha: onde fica, como liga, e o que nunca fazer.
+
+[01:26] Regra que dá para conferir
+E aqui está a diferença entre bilhete que funciona e bilhete ignorado. Siga as boas práticas não quer dizer nada. Não dá para conferir.
+Arquivo novo vai na pasta tal. O frete vem em linha separada. Isso, qualquer pessoa olha e diz: cumpriu ou não cumpriu.
+E repare na última. Proibiu? Diga o que fazer no lugar. Só proibir deixa a porta aberta.
+
+[01:52]
+Outra armadilha: a cada problema, você soma uma linha. Um dia o arquivo tem trezentas, e ele segue metade.
+A regra para entrar é: errou duas vezes a mesma coisa. A regra para sair é: ninguém sabe mais explicar por que aquela linha existe.
+O tamanho bom é o de uma página.
+
+[02:11] Bilhete não é trava
+E um limite importante. O CLAUDE.md orienta. Ele não tranca. Na maior parte das vezes, é seguido. Na maior parte.
+Se a regra não pode falhar nunca, ela precisa virar um hook, que é um programa que barra de verdade. Esse é o assunto do episódio treze.
+
+=== NO SEU DIA ===
+
+[02:31] O projeto da reforma da loja
+Um caso real de projeto. A reforma de uma loja, que vai durar três meses, com pedreiro, orçamento e cronograma.
+Semana um. Você cria o projeto, escreve o objetivo em duas linhas e coloca só os arquivos que importam.
+Diz uma regra: guarde que não pode ter obra em dezembro, porque é o mês que mais vende.
+Semana sete. O pedreiro pede para adiar a pintura. O Claude monta o novo cronograma e avisa: isso cai em dezembro, e você pediu para evitar.
+Uma frase dita na primeira semana evitou um problema sete semanas depois. Você nem lembrava mais dela.
+E quando o orçamento mudar, troque o arquivo velho pelo novo. Documento vencido dentro do projeto vira erro com cara de verdade.
+
+=== NA TELA ===
+
+[03:17] Quatro linhas de regra
+Vamos ver a diferença na prática. Eu criei uma pasta de treino com um CLAUDE.md de quatro regras.
+A última é a mais interessante: não prometa prazo. Escreva prazo a confirmar, e avise quem pediu.
+  | (CLAUDE.md)
+  | # Loja de exemplo (treino)
+  | - OS quer dizer ordem de serviço.
+  | - Preço sempre com o frete em linha separada.
+  | - Resposta: a conclusão vem na primeira linha.
+  | - Não prometa prazo. Escreva "prazo a confirmar"
+  | e avise quem pediu.
+
+[03:32] O mesmo pedido, com e sem o bilhete
+Fiz o mesmo pedido em duas pastas. Escreva a mensagem para o cliente: conserto mil e duzentos, frete oitenta.
+Na pasta sem o bilhete, veio um texto correto e comum.
+Na pasta com o bilhete, o frete ficou na linha dele, apareceu o prazo a confirmar, e ainda veio um aviso para quem pediu.
+Eu não falei de prazo no pedido. Foi a regra que falou por mim.
+  | > Escreva a mensagem para o cliente: conserto do compressor R$ 1.200, frete R$ 80. Só o texto, até 40 palavras.
+  | Conserto do compressor: R$ 1.200,00. Frete: R$ 80,00. Total: R$ 1.280,00. Qualquer dúvida, estou à disposição.
+  | Olá! O conserto do compressor está orçado em R$ 1.200,00.
+Frete: R$ 80,00.
+Prazo: a confirmar.
+  | Aviso: o prazo ficou como "a confirmar", conforme a regra da loja. Confirme a data antes de enviar.
+
+[03:56] Como começar o seu
+E como começar o seu? O comando barra init lê a pasta e escreve uma primeira versão.
+Corte tudo que ele descobriria sozinho em cinco segundos.
+E quando ele errar de novo, não brigue. Diga: grave isso no CLAUDE.md.
+Depois teste numa conversa nova. É ali que a regra prova que funciona.
+
+=== 5 USOS ===
+
+[04:17]
+Cinco maneiras de usar. Um: escreva hoje cinco frases sobre você. O que faz, seus trabalhos principais, suas siglas, como quer a resposta e o que evitar.
+Dois: crie um projeto para cada trabalho que volta toda semana.
+Três: transforme cada proibição em, faça isto no lugar.
+Quatro: tenha uma parte chamada, coisas que você costuma errar. Vale ouro.
+E cinco: uma vez por mês, leia o arquivo e apague a linha que ninguém sabe explicar.
+
+=== PARA LEVAR ===
+
+[04:48] Quatro coisas para guardar
+Para levar. Regra dita na conversa vale hoje. Regra guardada vale sempre.
+Boa regra dá para conferir olhando.
+Curto é seguido. Comprido é ignorado.
+E o CLAUDE.md orienta. Para trancar, existe outra coisa.
+No próximo episódio, o Claude sai para buscar: na internet, no seu e-mail e nos seus arquivos.

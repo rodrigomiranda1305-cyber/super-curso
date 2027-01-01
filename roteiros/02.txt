@@ -1,0 +1,108 @@
+EPISÓDIO 2: O que ela sabe, até quando, e como conferir
+Etapa 1: Entender a máquina
+Duração: 06:05
+
+Saber o assunto, a data e a fonte decide quanto confiar.
+
+AULAS ORIGINAIS QUE ELE COBRE
+- Curso 9, O que a IA pode e onde erra: aula 3.1, Conhecimento: o que ela sabe e até quando
+- Curso 9, O que a IA pode e onde erra: aula 3.2, Prática: o mapa dos significados
+- Curso 9, O que a IA pode e onde erra: aula 6.1, Quando duas propriedades se encontram
+- Curso 9, O que a IA pode e onde erra: aula 6.2, Próximos passos: confiança na medida
+- Curso 6, Claude no dia a dia: aula 3.3, Pesquisa a fundo
+
+=== O PROBLEMA ===
+
+[00:00]
+No episódio passado, vimos que a IA escreve o que é provável. Agora vem a pergunta prática: em que assunto dá para confiar nela?
+Porque ela sabe muita coisa mesmo. O problema é que ela não avisa direito onde o saber dela acaba.
+
+[00:15] Uma pergunta simples, uma resposta vencida
+Imagine que você pergunta quem é o representante de uma marca de máquinas na sua cidade.
+Ela responde com nome e telefone. Você liga. A empresa fechou há dois anos.
+Repare: aqui ela nem inventou. Aquilo já foi verdade um dia. Só que venceu. E ninguém colou uma etiqueta de validade na resposta.
+
+=== A IDEIA ===
+
+[00:37] data de corte
+O primeiro conceito é a data de corte. O modelo leu uma montanha de texto até um certo dia. Depois disso, ele não leu mais nada.
+É como um colega brilhante que passou um ano numa ilha, sem internet. Ele sabe muito. Só não sabe o que aconteceu enquanto estava fora.
+
+[00:55]
+Agora, a pergunta que resolve quase tudo. Em vez de perguntar se a IA sabe, pergunte outra coisa.
+Isso aparecia muito no que ela leu? Se aparecia, a resposta costuma ser boa. Se aparecia pouco, ela vai completar com o parecido.
+
+[01:12] Coberto e descoberto
+Como funciona um pistão. Como se escreve um e-mail de cobrança educado. O que é margem de lucro. Tudo isso apareceu milhões de vezes, e não muda.
+Já o preço de hoje, a lei que mudou, a versão nova de um programa, a regra da sua cidade ou o jeito da sua empresa: isso ela viu pouco, viu velho ou nunca viu.
+
+[01:33] Três pegadinhas do que ela sabe
+E tem três pegadinhas. A primeira: ela sabe coisas sem saber onde leu. Se você pedir a fonte de cabeça, ela pode montar uma que só parece real.
+A segunda: o que era comum nos textos vira o normal dela. Peça para descrever o seu cliente típico, e vem um cliente de livro, não o seu.
+A terceira: ir bem num assunto não garante o assunto vizinho. Ela pode acertar tudo de elétrica e escorregar em refrigeração.
+
+[02:01] Como ela acha o que é parecido
+Vale saber como a máquina guarda sentido, porque isso explica a busca que você vai usar o tempo todo. Cada texto vira um endereço num mapa gigante.
+Textos com sentido parecido ficam perto. Como no mercado: o macarrão fica do lado do molho, não por ordem alfabética, e sim pelo uso.
+Por isso, quando você procura carro, ela acha também automóvel. O nome técnico desse endereço é embedding. Não precisa decorar. Guarde a ideia: ela busca por sentido.
+
+[02:32] Dê nome ao erro, e o conserto aparece
+Quando a resposta vem ruim, não saia mudando o pedido no escuro. Descubra primeiro que tipo de erro foi. São quatro bem comuns.
+Detalhe inventado. O conserto é dar a fonte, ou ligar a busca na internet.
+Regra esquecida no meio da conversa. O conserto é repetir a regra, ou recomeçar.
+Conta ou raciocínio errado, com muita certeza. Peça os passos, ou mande usar um programa.
+E premissa errada. Você afirmou uma coisa falsa, e ela seguiu a sua linha. O conserto é perguntar: tem alguma coisa errada no que eu disse?
+
+=== NO SEU DIA ===
+
+[03:09] Escolher um fornecedor com a Pesquisa
+Um caso de empresa. Você precisa escolher um fornecedor de peças. Pedir assim, me indique bons fornecedores, traz uma lista rasa, tirada da memória.
+No Claude existe o modo Pesquisa. Ele investiga por vários minutos, em muitas fontes, e volta com um relatório cheio de links. No momento, pede plano pago.
+O segredo é gastar tempo no pedido. Diga as seções que você quer: preço, prazo, garantia, reclamações. Diga que fontes valem e o que descartar.
+E na volta, não confira tudo. Abra só os links que sustentam a decisão. Se a escolha depende do prazo de entrega, é esse link que você abre.
+
+=== NA TELA ===
+
+[03:53] Um manual de mentira, para testar
+Vamos ver isso acontecendo. Eu criei um manual inventado, de um compressor que não existe. Ele fala de óleo, correia, pressão e filtro.
+Repare que ele não fala nada sobre o torque do cabeçote. Isso é de propósito.
+  | (manual.txt)
+  | MANUAL DE EXEMPLO (inventado para treino)
+  | COMPRESSOR TR-200
+  | Página 7   Óleo: a cada 500 horas ou 6 meses
+  | Página 12  Correia: a cada 1.000 horas
+  | Página 19  Pressão máxima: 175 libras
+  | Página 23  Filtro de ar: limpar toda semana
+
+[04:08] Mesma máquina, três perguntas
+Primeira pergunta, com o arquivo na mão: de quanto em quanto tempo troco o óleo, e em que página está?
+Resposta: a cada quinhentas horas ou seis meses, página sete. Dá para abrir e conferir.
+Segunda: qual é o torque? Use só este arquivo e, se não estiver nele, diga que não encontrou.
+E ele disse: o manual não traz essa informação. É exatamente isso que você quer. Um não sei honesto vale mais que um número bonito.
+  | > Leia manual.txt. De quantas em quantas horas troco o óleo do TR-200, e em que página está? Responda usando só este arquivo, em no máximo 2 frases.
+  | Você troca o óleo do TR-200 a cada 500 horas ou 6 meses, o que vier primeiro. Essa informação está na página 7 do manual.txt.
+  | > Leia manual.txt. Qual o torque de aperto do cabeçote do TR-200? Use só este arquivo. Se não estiver nele, diga que não encontrou. No máximo 2 frases.
+  | O manual.txt não traz o torque de aperto do cabeçote do TR-200, então não encontrei essa informação. Ele só cobre óleo (pág. 7), correia (pág. 12)...
+
+[04:37]
+Para ser justo: perguntei também sem arquivo nenhum, e desta vez ele admitiu que não sabia. Os modelos novos admitem mais.
+Mas não dá para apostar nisso. O que garante é o seu pedido: a fonte na mão e a porta de saída, se não achar, diga.
+
+=== 5 USOS ===
+
+[04:54]
+Cinco maneiras de usar isso. Um: preço, cargo, lei e versão de programa, sempre com a busca ligada. Sempre.
+Dois: coloque uma porta de saída em todo pedido de dado. Escreva: se não encontrar, diga que não encontrou.
+Três: antes de pedir texto para o seu cliente, conte quem ele é, com três frases reais que ele já falou.
+Quatro: na pesquisa grande, entregue as seções prontas e peça a data de cada dado.
+E cinco: quando der errado, escreva o nome do erro. Inventou, esqueceu, errou a conta ou seguiu uma premissa minha? O conserto sai dali.
+
+=== PARA LEVAR ===
+
+[05:34] A checagem de dez segundos
+Para levar: uma checagem de dez segundos, antes de confiar uma tarefa para a IA. O piloto experiente faz a lista antes de decolar justamente porque sabe voar.
+Pergunta um: é assunto batido?
+Dois: pode ter vencido?
+Três: a fonte está na conversa?
+Quatro: quanto custa se estiver errado?
+Se a última resposta for caro, abra a fonte. No próximo episódio: por que uma conversa boa vai ficando ruim, e o que fazer.

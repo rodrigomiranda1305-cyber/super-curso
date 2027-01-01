@@ -1,0 +1,107 @@
+EPISÓDIO 11: Pesquisar e ligar as suas fontes
+Etapa 3: Claude todo dia
+Duração: 04:24
+
+Conectores, busca e pesquisa a fundo, com link para conferir.
+
+AULAS ORIGINAIS QUE ELE COBRE
+- Curso 6, Claude no dia a dia: aula 3.1, Ligar seus aplicativos
+- Curso 6, Claude no dia a dia: aula 3.2, Buscar em todos os aplicativos
+- Curso 11, Implantar numa empresa: aula 3.2, Conectores
+- Curso 16, Plataforma do Claude: aula 3.1, Ferramentas que já vêm prontas
+- Curso 18, Ferramentas pela API: aula 3.1, Contas feitas por programa
+- Curso 18, Ferramentas pela API: aula 3.2, Busca só nos sites de confiança
+
+=== O PROBLEMA ===
+
+[00:00]
+O contrato diz trinta dias. O e-mail combinou quarenta e cinco. E a planilha está com vinte e oito.
+Cada pessoa da empresa olha para um lugar, e todas têm certeza. Sozinho, você levaria uma hora para achar essa diferença.
+
+[00:15]
+Quando o Claude enxerga as suas fontes, a pergunta muda. Você para de pedir, abra o contrato.
+E passa a perguntar: onde é que os meus documentos discordam?
+
+=== A IDEIA ===
+
+[00:26] conector
+A peça principal se chama conector. É a ligação oficial com um aplicativo: e-mail, agenda, arquivos da nuvem.
+Ele usa a sua conta e só enxerga o que você já podia enxergar. Desligou, o acesso acaba na hora.
+
+[00:41] Ler primeiro, escrever depois
+A escolha mais importante é entre ler e escrever. Ler é procurar, resumir, comparar. O pior que acontece é uma resposta ruim.
+Escrever é mandar e-mail, mudar planilha, apagar evento. Aí o erro sai para o mundo.
+É como o contador: ele recebe acesso para ver o extrato. Fazer Pix é outra história.
+
+[01:02] Cada ação tem três ajustes
+E dentro de cada conector, cada ação pode ter um ajuste. Sempre pode, para o que só lê.
+Pedir aprovação, para o que muda alguma coisa.
+E bloqueada, para o que você não quer que aconteça nunca.
+
+[01:16] Três jeitos de buscar informação
+Fora dos seus arquivos, existem três ferramentas, e cada uma serve para um tamanho de pergunta.
+Busca na internet: pergunta rápida, resposta com link. Qual é o prazo, qual é o preço, o que mudou na regra.
+Pesquisa a fundo: para comparar e decidir. Vários minutos, muitas fontes e um relatório.
+E contas feitas por programa. Essa quase ninguém conhece, e resolve um problema enorme.
+
+[01:43]
+Pedir que a IA olhe doze planilhas e diga o total é pedir um chute com confiança. Lembra? Ela escreve o provável.
+O certo é pedir que ela escreva um programa, rode, e conte o que o programa mostrou. Muitas vezes ela já faz isso sozinha. Peça assim mesmo.
+
+[02:01] Escolha onde ela procura
+Na internet, escolha onde procurar. Site oficial ganha de blog. Fabricante ganha de fórum.
+Um exemplo dos cursos: uma proposta citava quatro normas técnicas. Buscando só nos sites oficiais, apareceu uma errada e outra com o item trocado.
+E aceite de bom grado a resposta: não consegui confirmar. Ela vale muito.
+
+=== NO SEU DIA ===
+
+[02:25] Antes da reunião de segunda
+Um caso para usar amanhã. Segunda cedo tem reunião com um cliente grande.
+Você pede: junte o que existe sobre este cliente no e-mail, na agenda e na pasta dele. Traga em uma página.
+Depois, a pergunta de ouro: onde as informações discordam, e qual é a mais nova?
+Peça o link de cada achado. Sem link, trate como não confirmado.
+E pergunte o que ela não conseguiu abrir. Muita resposta incompleta vem daí: uma pasta sem acesso que ninguém percebeu.
+
+=== NA TELA ===
+
+[02:57] 120 vendas numa planilha
+Na tela: eu criei uma planilha de treino com cento e vinte linhas de venda inventadas. Data, peça, quantidade e preço.
+  | (vendas.csv)
+  | data,peca,quantidade,preco
+  | 2026-11-01,correia,2,85
+  | 2026-11-01,óleo,1,62
+  | 2026-11-01,filtro,3,48
+  | ... mais 117 linhas
+
+[03:05] Some, mas com um programa
+E pedi o faturamento por peça, com uma frase a mais: use um programa para calcular.
+Ele escreveu o programa, rodou, e respondeu com o que o programa mostrou.
+Eu tinha feito a conta por fora antes. Bateu, centavo por centavo. Repare que óleo e filtro têm dois reais de diferença. No olho, ninguém acerta isso.
+  | > Some o faturamento de vendas.csv (quantidade x preco) por peça e o total. Use um programa Python para calcular.
+  | correia: R$ 7.310,00
+  | óleo: R$ 4.898,00
+  | filtro: R$ 4.896,00
+  | válvula: R$ 8.320,00
+  | Total: R$ 25.424,00
+
+[03:27] Uma pergunta que cruza fontes
+E com os conectores ligados, o pedido fica assim.
+Repare em tudo o que está ali: onde procurar, o que comparar e a prova.
+
+=== 5 USOS ===
+
+[03:35]
+Cinco maneiras de usar. Um: ligue um conector só, o que você mais usa, e passe uma semana apenas lendo.
+Dois: pergunte onde as fontes discordam, em vez de pedir um resumo.
+Três: em toda soma que vale dinheiro, escreva: use um programa para calcular.
+Quatro: na pesquisa, liste os sites que valem e peça a data de cada informação.
+E cinco: termine com, o que você não conseguiu acessar ou confirmar?
+
+=== PARA LEVAR ===
+
+[04:03] Quatro coisas para guardar
+Para levar. Comece lendo. Escrever se conquista.
+Achado sem link não está confirmado.
+Conta se faz com programa.
+E a melhor pergunta é onde as fontes discordam.
+Fim da terceira etapa. Na próxima, a gente entra no Claude Code e aprende o jeito certo de conduzir um trabalho.

@@ -1,0 +1,100 @@
+EPISÓDIO 8: O seu nome vai embaixo
+Etapa 2: Trabalhar bem com ela
+Duração: 04:52
+
+Privacidade, verdade e responsabilidade pelo que você entrega.
+
+AULAS ORIGINAIS QUE ELE COBRE
+- Curso 8, Fluência em IA: a base: aula 9.1, Diligência: criar, contar e responder
+- Curso 5, Fluência para quem constrói: aula 5.1, Assumir o que você põe no ar
+- Curso 10, IA na empresa pequena: aula 4.1, Uso transparente
+- Curso 10, IA na empresa pequena: aula 5.2, A pessoa no comando
+
+=== O PROBLEMA ===
+
+[00:00]
+Uma proposta sai linda, com um preço errado. O cliente liga. E alguém diz: ah, foi a inteligência artificial que fez.
+Essa frase não explica nada e não desculpa nada. Para o cliente, quem errou foi você.
+
+[00:15]
+O quarto D é a diligência. Eu prefiro chamar de zelo. É a parte menos divertida, e é a que separa quem usa IA de quem confia nela no escuro.
+
+=== A IDEIA ===
+
+[00:25] Zelo tem três momentos
+O zelo acontece em três momentos. Antes: que dado eu estou entregando, e para qual ferramenta?
+Durante a entrega: alguém precisa saber que teve IA nisso?
+E depois: eu conferi, e assumo?
+
+[00:39] Antes de colar, de quem é esse dado?
+Comece pelo dado. Antes de colar qualquer coisa numa conversa, pergunte: de quem é isso?
+Nome, telefone, documento, salário, saúde, voz gravada de outra pessoa: isso não é só seu. Só entra se for necessário, e num serviço com regra clara.
+E quase nunca é necessário. Para analisar uma planilha de vendas, ela não precisa do nome de ninguém. Cliente A, cliente B resolve.
+
+[01:07] higiene de dados
+O nome disso é higiene de dados. É como lavar a mão antes de cozinhar: rápido, sem graça, e evita um problema grande.
+E tem um detalhe de contrato: em alguns planos e em algumas ferramentas, a conversa pode ser usada para treinar o modelo. Isso se vê nos ajustes de privacidade. Cinco minutos lendo valem a pena.
+
+[01:28] Senha e chave não são texto
+Um cuidado à parte: senha, código e chave de acesso não vão para conversa nenhuma. Nem para a IA, nem para o grupo da equipe.
+Uma chave de acesso funciona como cartão de crédito. Quem estiver com ela gasta no seu nome.
+Se escapou, não basta apagar a mensagem. Troque a chave.
+
+[01:48] Contar que teve IA
+Segundo momento: contar. Quando a pessoa pode se sentir enganada, conte. Um atendimento automático, por exemplo.
+Um empresário colocou IA para atender o telefone da oficina. No início, irritou todo mundo, e a IA chegou a inventar um endereço.
+Melhorou quando ela passou a dizer: sou a assistente virtual, posso ver o andamento do conserto ou chamar alguém. Hoje resolve cerca de metade das ligações.
+
+[02:15]
+O terceiro momento é assumir. E existe um teste honesto para saber se você está usando a IA ou dependendo dela.
+Se você consegue explicar o que ela fez, está usando. Se não consegue, está dependendo.
+Não precisa saber fazer sozinho. Precisa saber contar, com as suas palavras, o que aquilo faz e o que acontece se der errado.
+
+=== NO SEU DIA ===
+
+[02:37] Um robô de cobrança, com zelo
+Vamos para um caso: colocar no ar um robô que cobra cliente atrasado por mensagem.
+Antes de ligar, você pergunta: que decisões você tomou sem me consultar? E descobre que ele manda mensagem até no domingo.
+Ele nasce com um botão de desligar. Um só, fácil de achar.
+E com um diário. Cada envio fica anotado, com hora, para quem foi e se chegou. O nome disso é log. Você descobre a falha pelo diário, e não pela reclamação.
+Começa pequeno, com cinco clientes. Uma semana olhando. Só depois abre para todos.
+E se não ficou bom, você desiste. Ter dado trabalho não é motivo para colocar no ar.
+
+=== NA TELA ===
+
+[03:22] Uma página de regras para a equipe
+Na prática, zelo vira uma página que qualquer pessoa da equipe consegue ler. Este é um modelo.
+Para que usamos.
+O que fica com gente.
+O que nunca entra numa conversa.
+Quem confere.
+E como respondemos quando um cliente pergunta se tem IA.
+  | (nossa-regra-de-IA.md)
+  | # Como usamos IA aqui
+  | Usamos para: rascunho, resumo, pesquisa e conferência.
+  | Fica com gente: preço, prazo, contratação e reclamação grave.
+  | Nunca entra: senha, documento e dado de saúde.
+  | Quem envia, confere. O nome de quem envia é o que vale.
+  | Se perguntarem: "usamos para ajudar, e uma pessoa revisa".
+
+[03:40] Limpando antes de analisar
+E o pedido limpo fica assim. Repare que nenhum nome aparece.
+Ela separa em três grupos e sugere um tom para cada. Você junta os nomes de volta, na sua planilha, no seu computador.
+
+=== 5 USOS ===
+
+[03:53]
+Cinco maneiras de usar. Um: troque nome por número antes de mandar planilha para análise. Leva um minuto.
+Dois: no fim de todo trabalho, pergunte: que decisões você tomou sem me consultar, e que risco ficou?
+Três: conte de volta. Explique com as suas palavras o que ela fez. Travou na explicação? Ainda não está pronto para assinar.
+Quatro: todo robô nasce com botão de desligar e diário.
+E cinco: escreva a página de regras da sua equipe. Cinco linhas já mudam o comportamento.
+
+=== PARA LEVAR ===
+
+[04:28] Quatro coisas para guardar
+Para levar. Antes de colar, pergunte de quem é o dado.
+Onde alguém pode se sentir enganado, conte que tem IA e deixe uma pessoa ao alcance.
+Se você não consegue explicar, não assine.
+E o nome embaixo é o seu.
+Com isso, os quatro Ds estão completos. Na próxima etapa, a gente abre o programa: qual Claude usar para cada trabalho.

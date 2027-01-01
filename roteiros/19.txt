@@ -1,0 +1,106 @@
+EPISÓDIO 19: MCP: a tomada padrão
+Etapa 5: Agentes, ferramentas e conexões
+Duração: 04:52
+
+Quem mantém a ligação, e as três peças: ferramenta, recurso e pedido pronto.
+
+AULAS ORIGINAIS QUE ELE COBRE
+- Curso 20, MCP do zero: aula 1.1, MCP: quem carrega o trabalho
+- Curso 20, MCP do zero: aula 1.2, O cliente no meio do caminho
+- Curso 20, MCP do zero: aula 2.1, Criar as funções do servidor
+- Curso 20, MCP do zero: aula 2.2, Testar antes de ligar
+- Curso 20, MCP do zero: aula 3.1, Fazer o cliente conversar
+- Curso 20, MCP do zero: aula 3.2, Dados prontos para consulta
+- Curso 20, MCP do zero: aula 3.3, Usar o dado sem gastar uma volta
+- Curso 20, MCP do zero: aula 3.4, Pedidos prontos no servidor
+- Curso 20, MCP do zero: aula 3.5, Escolher um pedido pronto na tela
+- Curso 20, MCP do zero: aula 4.2, Quem manda em cada peça
+- Curso 7, Claude Code do zero: aula 4.4, MCP, a visão geral
+- Curso 16, Plataforma do Claude: aula 3.3, MCP: ligar o que é dos outros
+
+=== O PROBLEMA ===
+
+[00:00]
+Você quer que o Claude converse com a agenda, com o e-mail e com o sistema de estoque. Três serviços, três ligações para construir.
+Aí a agenda muda um detalhe. A sua ligação quebra. E você descobre na segunda-feira de manhã, com o cliente na linha.
+
+[00:17]
+O problema não é construir a ligação. É consertar para sempre.
+E se quem cuida dela fosse o próprio dono do serviço?
+
+=== A IDEIA ===
+
+[00:26] MCP
+Essa é a ideia do MCP. A sigla, em inglês, quer dizer protocolo de contexto para modelos. Pense numa tomada.
+Antes, cada aparelho tinha um plugue diferente. Com a tomada padrão, qualquer aparelho encaixa em qualquer parede.
+
+[00:42] Quem faz o quê
+São três personagens. O Claude, que escolhe o que quer.
+O cliente, que leva o recado. No Claude Code e no aplicativo, ele já vem pronto.
+E o servidor, que é o programa do outro lado, e faz de verdade. Quem escreve o servidor costuma ser o dono do serviço.
+
+[01:01] Três peças, três donos
+E um servidor pode oferecer três tipos de peça. O jeito de não confundir é perguntar: quem decide usar?
+Ferramenta: quem decide é o Claude. Consultar estoque, criar evento.
+Recurso: é um dado só para ler, e quem decide é o programa. Por exemplo, você digita arroba, escolhe um documento, e ele já entra na conversa.
+E pedido pronto: quem decide é a pessoa. Ela digita uma barra, escolhe na lista e completa um campo.
+O pedido pronto é valioso. O especialista escreve uma vez, testa, e todo mundo passa a pedir como especialista.
+
+[01:39] Quando usar cada caminho
+E quando usar MCP, e quando não? Ferramenta própria para o que é seu. O seu cálculo, a sua regra.
+Skill para o seu jeito. E MCP para o que é dos outros, porque quem muda, conserta.
+
+[01:53] Ligar pouco e com cuidado
+Um cuidado. Cada servidor ligado ocupa espaço na mesa, e pode agir em seu nome.
+Então ligue só o que vai usar. Prefira o servidor oficial, feito pelo dono do serviço, ao de um desconhecido.
+E comece com chave de leitura. Escrever, só quando uma tarefa provar que precisa.
+
+=== NO SEU DIA ===
+
+[02:13] O balcão que consulta o estoque
+Um caso. A loja tem um sistema de estoque antigo. O vendedor para o atendimento, abre outra tela, procura o código, volta.
+Alguém cria um servidor pequeno, com uma ferramenta só: consultar estoque. Só lê.
+Antes de ligar no Claude, testa o servidor sozinho, na bancada. Peça certa, peça que não existe, campo vazio.
+Depois liga. O vendedor pergunta em português: tem correia do modelo de dez pés?
+E se amanhã o sistema de estoque mudar, só o servidor muda. O Claude, as skills e o jeito de perguntar continuam iguais.
+
+=== NA TELA ===
+
+[02:51] Um servidor de estoque, por dentro
+Eu montei esse servidor, de brinquedo, com três peças. E gravei a conversa entre ele e o Claude. Primeiro, a pergunta.
+O cliente pergunta: o que você sabe fazer? O servidor responde: consultar estoque.
+Agora vem a parte bonita, que não foi combinada. O Claude chamou a ferramenta com o nome do campo errado. Escreveu termo, e o certo era peça.
+O servidor não deu um erro mudo. Ele explicou: não conheço essa peça, as peças são correia, filtro e válvula.
+E o Claude se corrigiu sozinho, na chamada seguinte. Válvula, zero. Filtro, três.
+É por isso que erro bem escrito vale ouro. Ele conserta o próximo passo.
+  | > Tem válvula no estoque? E filtro?
+  | CLIENTE   tools/list   (o que você sabe fazer?)
+SERVIDOR  consultar_estoque: "Diz quantas unidades..."
+  | CLIENTE   consultar_estoque { termo: "válvula" }
+  | SERVIDOR  erro: "Não conheço ''. Peças: correia, filtro, válvula."
+  | CLIENTE   consultar_estoque { peca: "válvula" }
+SERVIDOR  válvula: 0 no estoque
+  | Não há válvula no estoque (0 unidades). Há 3 filtros disponíveis.
+
+[03:38] O que você faz, sem programar
+E o que você faz com isso, sem programar? O comando barra MCP mostra o que está ligado e deixa desligar.
+Se o serviço que você usa tem servidor oficial, peça ao Claude: ligue este servidor, só com as funções de leitura.
+E escreva uma skill ao lado, ensinando o seu jeito de usar aquilo. A tomada dá energia. O jeito de cozinhar é seu.
+
+=== 5 USOS ===
+
+[04:01]
+Cinco maneiras de usar. Um: liste os três sistemas que você mais abre no dia, e veja se cada um tem servidor oficial.
+Dois: comece todos só com leitura, por um mês.
+Três: uma vez por mês, veja a lista e desligue o que não usou.
+Quatro: ao contratar uma integração, pergunte: quem conserta quando o serviço mudar?
+E cinco: transforme em pedido pronto a tarefa que cada pessoa da equipe pede de um jeito diferente.
+
+=== PARA LEVAR ===
+
+[04:29] Quatro coisas para guardar
+Para levar. MCP é a tomada padrão, e quem cuida é o dono do serviço.
+Ferramenta é do Claude, recurso é do programa, pedido pronto é da pessoa.
+Erro que explica faz ele se corrigir.
+E ligue pouco, começando por ler.
+No próximo episódio, o que muda quando essa ligação sai do seu computador e vai para a internet.

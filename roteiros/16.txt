@@ -1,0 +1,110 @@
+EPISÓDIO 16: Ajudantes com cabeça limpa
+Etapa 4: Claude Code
+Duração: 04:59
+
+Subagentes e trabalhos ao mesmo tempo, sem bagunça.
+
+AULAS ORIGINAIS QUE ELE COBRE
+- Curso 3, Subagentes: aula 1.1, O que são subagentes
+- Curso 3, Subagentes: aula 1.2, Criar um subagente
+- Curso 3, Subagentes: aula 1.3, Desenhar subagentes que funcionam
+- Curso 3, Subagentes: aula 1.4, Quando usar subagentes
+- Curso 7, Claude Code do zero: aula 4.2, Subagentes, a visão geral
+- Curso 14, Fazer sistemas com IA, do começo ao fim: aula 4.4, Vários trabalhos ao mesmo tempo
+
+=== O PROBLEMA ===
+
+[00:00]
+Você faz uma pergunta simples: em que arquivo está a regra do desconto? Para responder, o Claude lê quarenta arquivos.
+A resposta tem uma linha. Mas os quarenta arquivos ficaram na mesa. E a conversa, que estava afiada, começa a esquecer as coisas.
+
+[00:17] A pesquisa que entupiu a conversa
+Olhe a mesa. Um pouco de instrução, e a sua conversa.
+E aí, uma pesquisa: quarenta arquivos lidos, para achar uma linha.
+E se essa bagunça acontecesse em outra sala, e só a resposta voltasse?
+
+=== A IDEIA ===
+
+[00:31] subagente
+O nome disso é subagente. É um ajudante que o Claude chama para uma tarefa. Ele trabalha numa conversa só dele, com a mesa limpa.
+Lê, procura, testa à vontade. No fim, devolve um resumo. A sua conversa recebe a resposta, e não a bagunça.
+
+[00:49]
+E quando vale a pena? Uma pergunta resolve.
+O caminho importa? Fique na conversa. Só o resultado importa? Mande um ajudante.
+
+[01:01] Três usos que valem a pena
+Três usos compensam quase sempre. O primeiro é pesquisa: ele revira tudo e volta com o lugar e a linha.
+O segundo é revisão. Quem construiu enxerga mal o próprio defeito. O ajudante chega sem conhecer a história, e olha como se fosse de outra pessoa.
+O terceiro é um trabalho com regras próprias, como um texto de venda que precisa seguir o guia da marca.
+
+[01:24] Três armadilhas
+E três armadilhas. A primeira: criar o ajudante especialista em finanças, que não sabe nada a mais. O Claude já sabe finanças. Título não dá poder.
+A segunda: a fila de ajudantes, em que cada um depende do que o anterior descobriu. É como três pessoas consertando uma máquina por telefone. Na terceira, ninguém sabe mais qual era o barulho.
+E a terceira: mandar um ajudante rodar os testes. Ele volta e diz, falhou. E o motivo ficou na outra sala.
+
+[01:57] Um bom ajudante tem quatro coisas
+Para criar um que funcione, quatro coisas. Uma descrição que diz quando chamar.
+Poucas ferramentas. Quem revisa só precisa ler.
+Um formato de resposta. É ele que ensina o ajudante a parar.
+E um espaço para contar o que travou, para ninguém bater na mesma parede de novo.
+
+[02:17] Ajudante ou outra frente?
+E não confunda ajudante com trabalho em paralelo. Ajudante é dentro da mesma conversa, tarefa curta.
+Frente paralela é outra conversa inteira, com a sua própria cópia da pasta. Lembra do worktree?
+Duas que mexem nos mesmos arquivos vão em fila, e não juntas.
+
+[02:35]
+E o limite não é a máquina.
+O limite é quanto você consegue revisar. Dá para ter arroz, feijão e carne no fogo. Cinco receitas novas juntas queimam alguma. E cada frente gasta do seu plano.
+
+=== NO SEU DIA ===
+
+[02:49] Antes de mandar a proposta
+Um caso para usar toda semana. Proposta pronta, cliente esperando. Você está com pressa e já leu o texto dez vezes. Não enxerga mais nada.
+Você chama o conferente. Ele só lê. Não sabe da pressa, não sabe quem escreveu.
+Ele responde em quatro linhas: o que é grave, o que é leve e o veredito.
+E ele não conserta. Isso é de propósito. Quem confere e conserta acaba aprovando o próprio remendo.
+
+=== NA TELA ===
+
+[03:19] O conferente
+Na tela, o arquivo do ajudante. Nome e quando usar.
+A ferramenta é uma só: ler. E o modelo é o mais leve, porque a tarefa é simples.
+E o formato da resposta, com três linhas.
+  | (.claude/agents/conferente.md)
+  | name: conferente
+  | description: Confere um texto antes de enviar ao cliente...
+  | tools: Read
+  | model: haiku
+  | GRAVE: conta errada, prazo ou promessa sem confirmação
+  | LEVE: português ou clareza
+  | VEREDITO: pode enviar | não envie
+
+[03:33] Ele achou o que ninguém viu
+Eu preparei uma proposta com erros escondidos, e pedi a conferência.
+Grave. A conta não fecha: peças, mão de obra e frete somam mil trezentos e trinta, e não mil duzentos e cinquenta. O frete ficou de fora.
+E tem mais: garantimos a entrega na sexta é uma promessa sem confirmação.
+Dois acentos, e o veredito: não envie. Oitenta reais e uma promessa. Foi isso que quatro linhas salvaram.
+  | > Peça ao subagente conferente para conferir proposta.txt e me mostre a resposta dele, sem acrescentar nada.
+  | GRAVE: linha 5, a conta está errada. Peças R$ 850,00 + mão de obra R$ 400,00 + frete R$ 80,00 somam R$ 1.330,00, não R$ 1.250,00.
+  | Linha 6, "Garantimos a entrega na sexta-feira" é uma promessa de prazo sem confirmação.
+  | VEREDITO: não envie
+
+=== 5 USOS ===
+
+[04:01]
+Cinco maneiras de usar. Um: peça ao Claude: crie um ajudante que confere as minhas propostas, só com permissão de ler.
+Dois: para procurar uma coisa em muitos arquivos, diga: use um ajudante e me traga só o lugar e a linha.
+Três: diga sempre o tamanho da resposta. Traga três, com preço, prazo e link. Assim ele sabe quando terminar.
+Quatro: peça as fontes junto com o resumo, já que você não viu o caminho.
+E cinco: comece com duas frentes ao mesmo tempo. Só abra a terceira quando estiver revisando as duas sem pressa.
+
+=== PARA LEVAR ===
+
+[04:37] Quatro coisas para guardar
+Para levar. Bagunça em outra sala, resposta na sua.
+O caminho importa, fique. Só o resultado importa, delegue.
+Quem confere não conserta.
+E o limite é a sua revisão, não a máquina.
+No próximo episódio: o Claude trabalhando com hora marcada, sem você na frente.

@@ -1,0 +1,112 @@
+EPISÓDIO 13: Permissão se combina, trava se constrói
+Etapa 4: Claude Code
+Duração: 04:58
+
+Modos de permissão, hooks e pastas separadas.
+
+AULAS ORIGINAIS QUE ELE COBRE
+- Curso 1, Claude Code em ação: aula 2.3, Modos de permissão
+- Curso 1, Claude Code em ação: aula 2.4, Hooks
+- Curso 7, Claude Code do zero: aula 4.5, Hooks, a visão geral
+- Curso 4, Claude Cowork: aula 4.1, Trabalhar com segurança
+- Curso 14, Fazer sistemas com IA, do começo ao fim: aula 6.2, Portões de aprovação
+
+=== O PROBLEMA ===
+
+[00:00]
+Ele pergunta: posso editar este arquivo? Sim. Posso rodar este comando? Sim. Posso, posso, posso. Na vigésima vez, você aperta sim sem ler.
+E é nessa hora que mora o acidente. Pergunta demais cansa. Pergunta de menos assusta.
+
+[00:20]
+Para sair disso, separe duas coisas que parecem iguais.
+Permissão é um combinado: até onde você vai sozinho. Trava é uma construção: isto não acontece, ponto.
+
+=== A IDEIA ===
+
+[00:32] Os modos, do mais preso ao mais solto
+Comece pelos modos de permissão. Do mais preso ao mais solto.
+Plano: ele lê e propõe, não edita.
+Manual: pergunta antes de editar e de executar.
+Aceitar edições: mexe nos arquivos sem perguntar. Atenção, porque isso inclui alguns comandos de arquivo, até apagar.
+Automático: trabalha direto, e um segundo modelo vigia cada ação, para barrar o que é perigoso.
+E existe um para quando não tem ninguém olhando: o que não foi liberado antes é negado na hora. Ele não fica parado esperando um sim de madrugada.
+
+[01:07] O que o vigia vê, e o que não vê
+Um cuidado com o automático. O vigia barra o perigoso: apagar sem volta, mandar dado sensível para fora, mexer no sistema que está no ar.
+Mas ele não sabe se o trabalho está certo. Uma conta errada passa tranquila, porque errado não é perigoso.
+Por isso, o automático combina com testes. O vigia cuida do perigo, e o teste cuida do acerto.
+
+[01:31] hook
+Agora, a trava. O nome é hook. É um programa seu, que o Claude Code roda sozinho num momento marcado. Ele não depende da memória nem da boa vontade da IA.
+Placa de não entre é instrução. Porta trancada é hook.
+
+[01:46] Todo hook tem três partes
+Todo hook tem três partes. Quando: por exemplo, antes de usar uma ferramenta.
+Para quê: só para comandos, por exemplo.
+E o que fazer: rodar o seu programa, que olha o pedido e decide.
+
+[01:59] Quatro momentos que você mais usa
+São quatro momentos principais. Antes da ação: serve para barrar.
+Depois da ação: serve para arrumar e registrar.
+Quando ele quer parar: serve para exigir a prova. Só termina se o teste passar.
+E quando a conversa começa: serve para lembrar o que ele precisa saber.
+
+=== NO SEU DIA ===
+
+[02:19] Três valores, três respostas
+Pense no caixa de uma loja. Um bom portão tem três respostas.
+Devolução de até cem reais: pode, sem perguntar.
+Até quinhentos: chama o gerente.
+Acima disso, só com o dono. E o cartaz explica como pedir.
+Com a IA é igual. Numa pasta de teste, livre. No que o cliente vê, pergunta. No banco de dados de verdade, só com autorização registrada.
+E um bom não sempre vem com três partes: diz não, explica por quê e mostra a porta certa.
+
+=== NA TELA ===
+
+[02:53] A trava, em português
+Veja uma trava de verdade, com a ideia escrita em português. Ela recebe a ação que o Claude quer fazer.
+Procura palavras de apagar.
+Se achar, escreve o motivo e o caminho certo.
+E devolve o número dois. Dois quer dizer barrado. Cuidado: o número um parece erro, mas deixa passar.
+  | (a ideia do arquivo trava.py)
+  | receba o comando que ele quer rodar
+  | se tiver alguma palavra de apagar:
+  | diga: "Apagar é proibido aqui. Mova para Descarte e avise."
+  | saia com o código 2     (2 = barra)
+
+[03:13] Testando a trava
+E trava que não foi testada não é trava. Então eu mandei três pedidos simulados.
+Apagar: barrado, com a explicação.
+Mover para a pasta de descarte: liberado. Listar os arquivos: liberado.
+  | $ python testar.py
+  | rm contrato-antigo.txt             -> BARRADO
+   Apagar é proibido aqui. Mova para Descarte e avise.
+  | mv contrato-antigo.txt Descarte/   -> liberado
+  | ls                                 -> liberado
+
+[03:29]
+E agora uma confissão. Enquanto este episódio era montado, uma trava dessas barrou o próprio Claude. O comando tinha a palavra de apagar no meio de um texto, e ela não quis saber.
+O jeito foi refazer de outra forma, sem apagar nada. É assim que tem que ser. Trava boa não faz exceção por simpatia.
+
+[03:48] Antes da trava, o terreno
+Mais simples que qualquer trava: monte o terreno para o erro não alcançar o que importa.
+Pasta só daquele trabalho, com uma cópia do material.
+E cuidado com verbo de duas leituras. Limpe a planilha pode ser tirar espaços ou apagar linhas. Uma palavra a mais evita o susto.
+
+=== 5 USOS ===
+
+[04:07]
+Cinco maneiras de usar. Um: escolha o modo pelo tamanho do estrago, e não pela pressa.
+Dois: liste três coisas que não podem acontecer nunca. Cada uma é candidata a trava.
+Três: peça ao próprio Claude para escrever o hook, e para provar que ele barra, com um caso de propósito.
+Quatro: em pasta delicada, trabalhe numa cópia.
+E cinco: todo bloqueio tem que dizer qual é a porta certa. Senão, alguém vai dar um jeito de contornar.
+
+=== PARA LEVAR ===
+
+[04:37] Quatro coisas para guardar
+Para levar. Permissão é combinado. Trava é programa.
+O vigia cuida do perigo. O teste cuida do acerto.
+Só quem roda antes consegue impedir.
+E trava sem teste não é trava.
+No próximo episódio, o recurso que mais economiza a sua vida: ensinar uma vez só.

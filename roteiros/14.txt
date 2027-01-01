@@ -1,0 +1,111 @@
+EPISÓDIO 14: Skills: ensine uma vez só
+Etapa 4: Claude Code
+Duração: 04:36
+
+Pasta, descrição e passos. E a diferença para as outras formas de ensinar.
+
+AULAS ORIGINAIS QUE ELE COBRE
+- Curso 2, Skills: aula 1.1, O que são skills
+- Curso 2, Skills: aula 1.2, Criar a primeira skill
+- Curso 2, Skills: aula 1.3, Configurar skills e usar vários arquivos
+- Curso 2, Skills: aula 1.4, Skills e as outras formas de personalizar
+- Curso 4, Claude Cowork: aula 2.3, Skills no Cowork
+- Curso 6, Claude no dia a dia: aula 2.3, Trabalhar com skills
+- Curso 7, Claude Code do zero: aula 4.3, Skills, a visão geral
+- Curso 16, Plataforma do Claude: aula 3.2, Skills pela API
+
+=== O PROBLEMA ===
+
+[00:00]
+Toda sexta você pede o mesmo relatório. E toda sexta explica de novo: primeiro as vendas, depois os atrasos, sem gráfico, meia página.
+Você virou o manual. E manual que fala cansa.
+
+[00:14]
+Guarde a frase deste episódio.
+Explicou a mesma coisa duas vezes? É uma skill esperando para ser escrita.
+
+=== A IDEIA ===
+
+[00:21] skill
+Skill quer dizer habilidade. Na prática, é uma pasta com um arquivo de texto dentro, chamado SKILL.md. Ali está o seu jeito de fazer aquele trabalho.
+É o manual que você entregaria para um colega no primeiro dia.
+
+[00:35] Por que ter vinte skills não pesa
+E tem um truque inteligente. No começo da conversa, ele lê só o nome e a descrição de cada skill. Uma linha.
+Quando o seu pedido combina com uma delas, ele abre as instruções.
+E se a instrução citar um arquivo de apoio, como uma tabela, ele abre só se precisar.
+Lembra da mesa de trabalho? Vinte skills custam vinte linhas. Por isso elas ganham de um CLAUDE.md gigante.
+
+[01:01] Descrição boa, descrição ruim
+Então, a parte mais importante não são as instruções. É a descrição. Ela decide se a skill entra ou não.
+Ajuda com avisos: não diz quando usar. Vai falhar.
+A boa responde duas perguntas: o que faz e quando usar. Com as palavras que você fala no dia a dia.
+
+[01:21] Qual ferramenta de ensinar?
+E como saber se é skill mesmo? Existem cinco lugares para guardar um ensinamento. A pergunta é: quando isso precisa valer?
+Sempre: CLAUDE.md.
+Só naquele assunto: skill.
+Toda vez que uma coisa acontece, sem exceção: hook.
+Trabalho grande, que merece uma sala separada: um ajudante, que a gente vê daqui a dois episódios.
+E dado que mora em outro sistema: uma ligação, chamada MCP.
+No uso real, eles trabalham juntos.
+
+[01:54] Passos ou critério?
+E o que escrever dentro? A maioria escreve só os passos. Abra a planilha, veja quem caiu, faça a lista.
+Num caso dos cursos, a lista vinha com quarenta e um clientes. Quando a gerente contou a regra que usava de cabeça, sobraram quatro, os que importavam.
+O valor da skill está no seu critério. Os passos, ele descobre sozinho.
+
+=== NO SEU DIA ===
+
+[02:17] Como nasce uma skill boa
+Como fazer isso no dia a dia? Não comece pela skill. Comece pelo trabalho.
+Faça a tarefa uma vez, junto com ele, corrigindo até ficar como você gosta.
+Aí diga: transforme o que fizemos numa skill. Pergunte o que faltar.
+Mostre um exemplo real que deu certo. Uma proposta que fechou negócio ensina mais do que dez linhas de adjetivo.
+Teste numa conversa nova, falando do seu jeito normal, sem citar o nome da skill.
+E cada correção futura volta para dentro dela. É assim que ela fica melhor que você no dia de cansaço.
+
+=== NA TELA ===
+
+[02:54] Uma skill inteira cabe numa tela
+Na tela: esta é uma skill de verdade, inteira. Nome e descrição, entre os três traços.
+E o jeito de fazer: começar pela notícia, o horário de retirada, a reserva de sete dias e uma pergunta no fim.
+  | (.claude/skills/aviso-de-peca/SKILL.md)
+  | name: aviso-de-peca
+  | description: Escreve o aviso para o cliente quando a peça
+  | dele chegou. Use quando pedirem "avisa que a peça chegou"...
+  | 1. Comece pela notícia: a peça chegou.
+  | 2. Diga a peça e o horário: segunda a sexta, das 8h às 18h.
+  | 3. Diga que ela fica reservada por 7 dias.
+  | 4. Termine com: "Quer que a gente entregue?"
+
+[03:08] O mesmo pedido, em duas pastas
+Fiz um pedido preguiçoso, do jeito que a gente fala: avisa pro cliente que a correia dele chegou.
+Sem a skill, veio isto. Correto, e vazio.
+Com a skill, a mesma frase preguiçosa trouxe o horário, a reserva e a oferta de entrega.
+Eu não citei a skill. Ele reconheceu o assunto pela descrição.
+  | > avisa pro cliente que a correia dele chegou. só o texto
+  | Oi! Sua correia chegou. Pode vir buscar quando quiser. Qualquer dúvida, é só me chamar.
+  | Oi! Sua correia chegou aqui na loja. Você pode retirar de segunda a sexta, das 8h às 18h, e ela fica reservada por 7 dias. Quer que a gente entregue?
+
+[03:29]
+Um último ajuste, para o que tem consequência. Publicar, cobrar, mandar para muita gente: você pode proibir que a skill ligue sozinha.
+Aí ela só funciona quando você chama pelo nome, com barra.
+
+=== 5 USOS ===
+
+[03:43]
+Cinco maneiras de usar. Um: anote por uma semana tudo o que você explicou duas vezes. Essa é a sua lista de skills.
+Dois: comece pela mais chata e repetida, não pela mais bonita.
+Três: na descrição, cole as frases que você fala de verdade, com os seus erros e tudo.
+Quatro: escreva a sua regra de corte em número. Só me avise se passar de tanto.
+E cinco: na mesma pasta, guarde um exemplo bom e um ruim, com o motivo.
+
+=== PARA LEVAR ===
+
+[04:13] Quatro coisas para guardar
+Para levar. Explicou duas vezes, vira skill.
+A descrição decide se ela entra.
+Guarde o seu critério, e não só os passos.
+E comece fazendo o trabalho, para só depois salvar o jeito.
+No próximo episódio: como saber se a skill presta, o que fazer quando ela não entra, e como dividir com a equipe.

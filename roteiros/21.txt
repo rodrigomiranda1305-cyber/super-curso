@@ -1,0 +1,89 @@
+EPISÓDIO 21: Mais rápido, mais barato e na nuvem
+Etapa 5: Agentes, ferramentas e conexões
+Duração: 04:35
+
+Consultas juntas, menos vaivém, último recurso e agente gerenciado.
+
+AULAS ORIGINAIS QUE ELE COBRE
+- Curso 18, Ferramentas pela API: aula 2.1, Várias consultas ao mesmo tempo
+- Curso 18, Ferramentas pela API: aula 2.2, Mostrar que está trabalhando
+- Curso 18, Ferramentas pela API: aula 3.3, Usar programa antigo sem API
+- Curso 18, Ferramentas pela API: aula 4.1, Baixar a conta de quem usa muita ferramenta
+- Curso 18, Ferramentas pela API: aula 5.2, Começar pelo que incomoda mais
+- Curso 16, Plataforma do Claude: aula 4.1, Agentes que rodam na nuvem
+- Curso 16, Plataforma do Claude: aula 4.2, O primeiro agente gerenciado
+
+=== O PROBLEMA ===
+
+[00:00]
+Dois pedidos iguais. A mesma pergunta, os mesmos arquivos, a mesma resposta certa. Um custou treze centavos de dólar. O outro, um.
+Não foi sorte, nem modelo diferente. Foi o caminho. E eu medi isso, você vai ver na tela.
+
+[00:19]
+Quando um agente fica lento ou caro, a reação comum é trocar de modelo. Quase sempre é a coisa errada.
+Antes de trocar o motor, olhe o caminho.
+
+=== A IDEIA ===
+
+[00:28] Por que a conta cresce
+Lembra da mesa de trabalho? A cada volta do laço, o agente relê a mesa inteira. As instruções, as ferramentas, a pergunta, e tudo o que já chegou.
+Leu quarenta fichas, uma por uma? Na última volta ele está relendo as trinta e nove anteriores.
+Então, o que mais pesa não é a resposta. É a quantidade de voltas.
+
+[00:51] Três remédios
+Existem três remédios. O primeiro: pedir junto o que não depende um do outro.
+É como em casa: máquina de lavar, arroz no fogo e uma mensagem, tudo ao mesmo tempo. Só dobrar a roupa espera a máquina. Num exemplo do curso, vinte segundos viraram onze.
+O segundo: trocar o vaivém por um programa. Em vez de abrir ficha por ficha, ele escreve um programa que lê todas e traz só o resultado.
+O terceiro: reaproveitar a parte que se repete. O nome disso é cache. É ler de novo por uma fração do preço, desde que o começo não mude.
+
+[01:28] Quando não existe porta
+E o programa antigo, que só tem janela e botão? O Claude consegue olhar a tela e clicar. Mas esse é o último recurso.
+Primeiro, veja se existe uma conexão pronta. Depois, uma API. Depois, um comando de terminal. Depois, o navegador.
+A tela vem por último, porque é lenta, é cara e pode ser enganada por um texto escrito nela. Se usar, que seja num computador separado, sem senhas, e com você aprovando os cliques.
+
+[01:59] O agente que mora na nuvem
+E quando o trabalho é longo demais para o seu computador? Existe o agente gerenciado, que roda nos servidores da Anthropic. São quatro peças.
+Quem faz, onde trabalha, uma rodada de trabalho, e os avisos do que está acontecendo. Ator, palco, apresentação e plateia.
+O segredo é escrever o que é pronto, e pôr outro para conferir. Atenção: parado não quer dizer pronto. Veja o motivo. E ele é cobrado pelo uso, fora da assinatura.
+
+=== NO SEU DIA ===
+
+[02:30] As ordens de serviço que ninguém recebeu
+Um caso bem comum. Oitenta ordens de serviço numa pasta. Quais venceram e não foram pagas? Quanto falta receber?
+Jeito um: ele abre uma por uma. Funciona. Mas são oitenta voltas, com a mesa enchendo.
+Jeito dois: ele escreve um programa, roda, e traz uma linha.
+E tem um bônus. No mês que vem, o programa já está pronto. Nem precisa mais do Claude.
+
+=== NA TELA ===
+
+[02:59] A mesma pergunta, medida duas vezes
+Fiz esse teste de verdade, com fichas inventadas e o modelo mais barato. Primeiro, com vinte fichas. Deu quase empate, um centavo cada.
+Depois, com oitenta. Uma por uma: oitenta e duas voltas, quase dois minutos, treze centavos de dólar.
+Com programa: nove voltas, oitenta e três segundos, um centavo.
+E as duas respostas iguais, e certas. Eu conferi com uma terceira conta, feita à parte.
+  | > Na pasta fichas ha 80 ordens de servico. Quanto falta receber das que nao foram pagas e venceram antes de 27/12/2026?
+  | Uma por uma   82 voltas   113 s   US$ 0.1322
+  | Com programa   9 voltas    83 s   US$ 0.0109
+  | Faltam receber 34.850, de 20 ordens.
+
+[03:29] O custo, com 20 e com 80 fichas
+Olhe o desenho. Com vinte fichas, tanto faz.
+Com oitenta, um dispara e o outro nem se mexe. É esse o ponto: caminho ruim não aparece no pequeno. Aparece quando cresce.
+
+=== 5 USOS ===
+
+[03:42]
+Cinco maneiras de usar. Um: mais de vinte arquivos? Peça: escreva um programa que leia todos e mostre só o resultado.
+Dois: ao pedir três pesquisas, diga: faça as três ao mesmo tempo, uma não depende da outra.
+Três: ficou lento? Pergunte quantas voltas ele deu, e por quê.
+Quatro: antes de mandar clicar na tela, pergunte se existe outra porta.
+E cinco: guarde o programa que ele escreveu. Tarefa que se repete não precisa de IA toda vez.
+
+=== PARA LEVAR ===
+
+[04:15] Quatro coisas para guardar
+Para levar. A conta cresce com as voltas, não com a resposta.
+O que é independente roda junto.
+Muitos arquivos pedem um programa.
+E clicar na tela é o último recurso.
+No próximo episódio, como parar de achar e começar a medir qual modelo, e qual pedido, é o melhor.

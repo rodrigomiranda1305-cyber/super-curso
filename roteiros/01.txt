@@ -1,0 +1,119 @@
+EPISÓDIO 1: Por que ela responde bonito e às vezes inventa
+Etapa 1: Entender a máquina
+Duração: 06:25
+
+A IA escreve a próxima palavra provável, e isso explica o melhor e o pior dela.
+
+AULAS ORIGINAIS QUE ELE COBRE
+- Curso 9, O que a IA pode e onde erra: aula 1.1, Capacidades e limites: o começo
+- Curso 9, O que a IA pode e onde erra: aula 1.2, De que IA estamos falando
+- Curso 9, O que a IA pode e onde erra: aula 1.3, De onde vem o jeito da IA
+- Curso 9, O que a IA pode e onde erra: aula 2.1, Previsão: de onde vêm as respostas
+- Curso 9, O que a IA pode e onde erra: aula 2.2, Prática: como se escolhe a próxima palavra
+- Curso 8, Fluência em IA: a base: aula 3.1, O básico da IA generativa
+- Curso 8, Fluência em IA: a base: aula 3.2, O que ela faz bem e onde falha
+- Curso 5, Fluência para quem constrói: aula 2.1, O que a IA faz bem e onde falha
+- Curso 10, IA na empresa pequena: aula 2.1, O que a IA faz e não faz pela empresa
+- Curso 6, Claude no dia a dia: aula 1.1, O que é o Claude
+
+=== O PROBLEMA ===
+
+[00:00]
+Você faz uma pergunta. A inteligência artificial responde na hora, com texto bonito e tom de quem sabe.
+E um pedaço daquilo é inventado. O pior é que a parte certa e a parte inventada têm exatamente a mesma cara.
+
+[00:14] Uma resposta que parece ótima
+Imagine uma loja de peças. Alguém pergunta para a IA qual é o torque de aperto do cabeçote de um compressor antigo.
+Ela responde: quarenta e cinco newton metro, conforme a página trinta e dois do manual.
+Tem número, tem página, tem segurança. Só que ninguém entregou o manual para ela. De onde saiu esse número?
+Quem entende a resposta a essa pergunta para de levar susto. É isso que a gente resolve hoje.
+
+=== A IDEIA ===
+
+[00:42] modelo de linguagem
+Por dentro do Claude existe um modelo de linguagem. É um programa que leu uma montanha de texto e aprendeu uma coisa só: adivinhar o que vem depois.
+Sabe quando o teclado do celular sugere a próxima palavra? A família é essa. A diferença é o tamanho.
+O teclado olha a última palavra. O modelo olha a conversa inteira, e aprendeu com texto que uma pessoa não leria em mil vidas.
+
+[01:07] Como nasce cada pedaço da resposta
+Então, quando você pergunta, ele não abre uma gaveta com a resposta pronta. Ele lê tudo o que está na conversa.
+Calcula quais pedaços de palavra têm mais chance de vir agora.
+Sorteia um deles, dando preferência aos mais prováveis.
+E começa de novo, pedaço por pedaço, até terminar. Esse pedaço de palavra tem nome: token. Você vai ouvir muito.
+
+[01:32] Onde o chão é firme e onde ele some
+Isso explica o melhor e o pior dela. Em assunto batido, que apareceu milhões de vezes no treino, o provável e o verdadeiro andam juntos.
+Em assunto raro, ela continua escrevendo com a mesma facilidade. Só que o chão sumiu. Ela completa com o que parece certo.
+Isso ganhou o nome de alucinação: informação falsa dita com toda a segurança. E ela quase sempre mora no detalhe: número, nome, data, página, link.
+
+[02:00]
+Guarde esta frase, que é a mais importante do episódio.
+Escrever bem e dizer a verdade são duas coisas separadas. A IA é treinada para a primeira. A segunda, você confere.
+
+[02:13] Duas fases de treino, quatro manias
+Tem mais uma peça. Depois de aprender a completar texto, o modelo passou por uma segunda escola, com exemplos e com gente dizendo qual resposta preferia.
+Foi ali que ele virou assistente. E foi ali que pegou quatro manias, porque pessoas gostam de resposta agradável e completa.
+A primeira mania é concordar fácil. Você aperta um pouco e ele muda de ideia, mesmo quando estava certo.
+A segunda é escrever demais.
+A terceira é encher de ressalva uma pergunta simples.
+E a quarta é soar mais certo do que está. Tom seguro não é prova de nada.
+
+[02:50] Toda IA é assim?
+Uma separação que evita confusão. O alerta do banco, quando aparece uma compra estranha, também é inteligência artificial. Mas é de outro tipo: ela separa. Suspeita ou normal.
+A que escreve a mensagem para contestar a compra é a que cria. A que separa erra de gaveta. A que cria pode inventar. São erros diferentes, e pedem cuidados diferentes.
+
+=== NO SEU DIA ===
+
+[03:15] O mesmo compressor, do jeito certo
+Vamos voltar para a loja de peças e refazer aquela pergunta.
+O número do torque é detalhe raro. Então ele não pode sair da memória da IA. A pessoa anexa o manual em PDF.
+E pede assim: responda usando só este manual, diga a página, e se não estiver aqui, diga que não encontrou.
+A resposta volta com a página. Alguém abre a página e olha. Leva dez segundos.
+Repare no que mudou. A IA não ficou mais inteligente. O que mudou foi de onde ela tirou a resposta.
+
+[03:49] Cuidado do tamanho do risco
+E não precisa conferir tudo. Pense nos pneus de um carro. Ninguém troca pneu novo, e ninguém viaja com pneu careca.
+Pedir dez ideias de título é pneu novo. Se uma for ruim, você joga fora.
+Mandar um valor, um prazo ou uma medida para um cliente é pneu careca. Aí, confira sempre.
+
+=== NA TELA ===
+
+[04:11] Um modelo de brinquedo, com 5 mensagens
+Agora vamos ver a ideia funcionando. Este é um programa minúsculo, que rodou de verdade. Ele leu só cinco mensagens curtas de trabalho.
+Pergunto: o que vem depois da palavra bom? Ele responde: dia, com setenta e cinco por cento. Trabalho, com vinte e cinco.
+Agora peço para ele escrever sozinho, sorteando pelas chances.
+Saiu: bom dia, segue o orçamento da peça. Frase perfeita. Mas olhe de perto: ninguém escreveu essa frase.
+  | $ python proxima.py bom
+  | bom -> dia        75%
+  | bom -> trabalho   25%
+  | $ python proxima.py bom 1
+  | bom dia segue o orçamento da peça
+
+[04:43] As cinco mensagens que ele leu
+Estas são as cinco mensagens que ele leu. Uma dizia bom dia, segue o orçamento. A outra dizia segue o orçamento da peça.
+Ele costurou as duas e criou uma terceira, que soa natural e nunca existiu. Se a peça era de outro cliente, virou um erro muito bem escrito.
+O Claude é absurdamente maior, olha a conversa toda e acerta muito mais. Mas a natureza é esta: ele monta o que soa provável.
+  | (mensagens.txt)
+  | bom dia tudo bem
+  | bom dia segue o orçamento
+  | bom dia segue o boleto
+  | bom trabalho equipe
+  | segue o orçamento da peça
+
+=== 5 USOS ===
+
+[05:10]
+Cinco maneiras de usar isso já. Um: antes de confiar num assunto novo, teste a IA num assunto que você domina. O tamanho do erro ali mostra o cuidado que você precisa ter no resto.
+Dois: dado preciso só com documento anexado. Escreva: use só este arquivo, e diga a página.
+Três: em todo texto pronto, passe o olho só nos detalhes. Número, nome, data, link. É ali que a invenção se esconde.
+Quatro: na hora de pedir opinião, não entregue a sua. Em vez de perguntar se o plano é bom, pergunte onde ele quebra.
+E cinco: dê uma nota de risco para cada tarefa que você passa para a IA, de um a cinco. Da três para cima, alguém confere antes de sair.
+
+=== PARA LEVAR ===
+
+[05:57] Quatro coisas para guardar
+Para levar com você. A IA não procura a resposta, ela escreve uma, pedaço por pedaço, pelo que é mais provável.
+Por isso ela brilha no que é comum e inventa no que é raro e detalhado.
+Tom seguro não é prova. Prova é a fonte aberta na sua frente.
+E o cuidado tem o tamanho do estrago que o erro faria.
+No próximo episódio: o que ela sabe, até quando ela sabe, e o jeito rápido de conferir.

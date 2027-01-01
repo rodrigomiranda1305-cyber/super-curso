@@ -1,0 +1,111 @@
+EPISÓDIO 4: Os 4 Ds: o método que serve para tudo
+Etapa 2: Trabalhar bem com ela
+Duração: 05:30
+
+Delegar, descrever, discernir e zelar, em dois ciclos.
+
+AULAS ORIGINAIS QUE ELE COBRE
+- Curso 8, Fluência em IA: a base: aula 1.1, Começo do curso de fluência
+- Curso 8, Fluência em IA: a base: aula 2.1, Por que fluência: três jeitos de usar
+- Curso 8, Fluência em IA: a base: aula 2.2, O mapa dos 4 Ds
+- Curso 8, Fluência em IA: a base: aula 10.1, Conclusão da fluência
+- Curso 5, Fluência para quem constrói: aula 1.1, Fluência em IA para quem constrói
+- Curso 5, Fluência para quem constrói: aula 1.2, Os 4 Ds
+- Curso 5, Fluência para quem constrói: aula 6.1, Fechamento: seu próximo projeto
+- Curso 10, IA na empresa pequena: aula 1.1, IA para quem toca uma empresa pequena
+- Curso 10, IA na empresa pequena: aula 1.2, Os 4 Ds na empresa
+
+=== O PROBLEMA ===
+
+[00:00]
+Tem gente que coleciona listas com cinquenta pedidos prontos para IA. Três meses depois, o programa mudou e metade da lista não serve mais.
+Truque envelhece. Critério fica. Este episódio é sobre o critério.
+
+[00:15] Duas oficinas, a mesma IA
+Imagine duas oficinas, na mesma rua, usando a mesma inteligência artificial.
+Numa, o dono pede um texto, copia, cola e manda para o cliente. Às vezes dá certo, às vezes ele passa vergonha.
+Na outra, o dono escolhe o que passar, explica bem, confere e assina embaixo. Ele tira o dobro da mesma ferramenta.
+O que separa os dois não é a tecnologia. É um método de quatro passos.
+
+=== A IDEIA ===
+
+[00:42] Os 4 Ds
+Ele se chama quatro Ds, e aparece em quase todos os cursos da Anthropic, a empresa que faz o Claude. São quatro perguntas.
+Primeiro D, delegação. Devo passar isso para a IA? E que pedaço?
+Segundo, descrição. Eu expliquei bem o que eu quero?
+Terceiro, discernimento. É olhar com crítica o que voltou. Está certo? Serve?
+Quarto, diligência, que é zelo. Eu respondo por isso, com o meu nome?
+
+[01:16] O ciclo de dentro, na conversa
+Esses quatro formam dois ciclos. O primeiro acontece dentro da conversa. Você descreve.
+Ela devolve um resultado, e você olha com crítica.
+E descreve de novo, melhor. Essa roda gira até ficar bom. Duas ou três voltas costumam bastar.
+
+[01:34] O ciclo de fora, na vida real
+O segundo ciclo acontece fora da conversa, na vida real. Antes de abrir a IA, você decide se aquilo deve ir para ela.
+E depois, quando o trabalho sai para o mundo, você responde por ele. Diante do cliente, não existe a desculpa: foi a IA que escreveu.
+
+[01:52]
+E aqui vai o dado mais útil dos cursos. Quase todo mundo pede bem. Pouca gente confere bem.
+Então, se você quiser melhorar um D só neste mês, melhore o terceiro.
+
+[02:04] Três jeitos de trabalhar com ela
+Agora, que tipo de ajuda você quer? São três jeitos, e quase todo mundo só usa o primeiro.
+Automação: você manda, ela faz. Resumir um contrato, por exemplo.
+Parceria: vocês pensam juntos. Decidir se vale a pena assinar o contrato. O caminho não está claro, e a conversa ajuda a enxergar.
+Autonomia: você define as regras e ela cuida sozinha. Vigiar os vencimentos de todos os contratos e avisar.
+Nenhum é melhor. Um projeto bom usa os três, cada um na sua hora.
+
+[02:40] O que pode ir e o que não pode
+E um limite que atravessa os quatro. Entregar a execução para a IA costuma ser seguro. Entregar o julgamento, não.
+Pense nela como um colega muito capaz e muito literal. Rápido, sabe de tudo um pouco, trabalha sem reclamar. Mas chegou hoje, e não conhece a sua história com aquele cliente.
+Quando ela erra, a falha quase sempre nasceu antes: num pedido mal explicado, ou num resultado que ninguém conferiu.
+
+=== NO SEU DIA ===
+
+[03:06] Uma cobrança atrasada, pelos 4 Ds
+Vamos passar os quatro numa situação comum: um cliente bom, antigo, está com um pagamento atrasado.
+Delegação. O rascunho da mensagem pode ir para a IA. A decisão de dar mais prazo, não. Essa é sua.
+Descrição. Você conta: é cliente há seis anos, nunca atrasou, e eu quero receber sem perder a amizade.
+Discernimento. Ela escreveu: evite medidas legais. Você lê e percebe que isso soa como ameaça. Volta e pede sem essa parte.
+Diligência. Antes de mandar, você confere o valor e a data no sistema. O nome no fim da mensagem é o seu.
+
+=== NA TELA ===
+
+[03:48] A página que você cola no começo
+Na prática, tudo isso começa com um documento de uma página. Ele conta quem você é, para não ter que explicar toda vez.
+O que você vende e para quem.
+Como você fala com as pessoas.
+O que você não aceita de jeito nenhum.
+E onde a caneta fica na sua mão.
+  | (meu-negocio.md)
+  | # Meu negócio
+  | Vendo: máquinas, peças e conserto.
+  | Para quem: oficina pequena, que não pode parar.
+  | Tom: direto, educado, sem palavra difícil.
+  | Nunca: prometer prazo que eu não confirmei.
+  | Nunca: dar desconto sem me perguntar.
+  | A decisão final é minha em: preço, prazo e garantia.
+
+[04:07] Peça um papel, não só um texto
+Com essa página na conversa, você pode pedir uma coisa que pouca gente pede: um comportamento.
+Ela para de elogiar e começa a procurar furo. Neste exemplo, a palavra garantimos virou uma promessa que ninguém confirmou.
+Você não pediu um texto. Você pediu um jeito de se comportar. Isso também é descrever.
+
+=== 5 USOS ===
+
+[04:27]
+Cinco maneiras de usar. Um: antes de abrir a IA, escreva numa linha como é um resultado bom o bastante.
+Dois: faça a sua página de apresentação hoje. Dez linhas resolvem. E cole no começo das conversas importantes.
+Três: escolha o jeito em voz alta. Quero que ela faça, que pense comigo ou que cuide disso por mim?
+Quatro: para aprender, diga: não me dê a resposta. Faça perguntas até eu chegar lá.
+E cinco: quando der errado, volte pelos quatro Ds. Era para delegar? Expliquei? Conferi? Quase sempre o erro nasceu antes da resposta.
+
+=== PARA LEVAR ===
+
+[05:09] Quatro perguntas para sempre
+Para levar, as quatro perguntas. Devo passar?
+Expliquei bem?
+Está certo?
+Eu respondo por isso?
+E lembre: quanto mais você entende do seu ofício, melhor a IA trabalha para você. No próximo episódio, a primeira pergunta a fundo: o que passar e o que fica.
